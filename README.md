@@ -73,7 +73,7 @@ In the before and after pictures, the original game is on top and mine is below.
 
 I started with the Okinawa, my favorite ship in the game. Seventeen ships have new models so far, if you count all four Clydesdales. Ten of them also have a [finer hull](#finer-hulls) now.
 
-The newest four are the Akula, the Excelsior, the original Constitution and the Tholian Ruby cruiser. The Akula has [a part of her own](#the-akula-then-and-now) below, and you can watch the Ruby [with sound on YouTube](https://youtu.be/gNjSCaBFAm0). Pictures of the other three are coming.
+The newest four are the Akula, the Excelsior, the original Constitution and the Tholian Ruby cruiser. [The Akula](#the-akula-then-and-now) and [the Ruby](#the-tholian-ruby) each have a part of their own below. Pictures of the other two are coming.
 
 <table>
   <tr valign="top">
@@ -224,6 +224,32 @@ The Akula never gets much love, so she got a full rebuild. Then I sent her strai
 </table>
 
 I staged the fight, but everything was recorded in the actual game, still running on its original engine. The thrusters, the phasers and the torpedo launch are slowed down.
+
+### The Tholian Ruby
+
+The Tholians got one episode in the original series. Klingon Academy gave them a whole fleet, and this is their Ruby cruiser. She's my first Tholian ship, and the Lexington is about to learn what a Tholian web is for.
+
+**[▶ Watch it with sound on YouTube](https://youtu.be/gNjSCaBFAm0)**
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/ruby-turn.webp" alt="The Tholian Ruby turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 730 triangles. Mine has 43,920.</td>
+    <td width="50%"><img src="pictures/ruby-pass.webp" alt="A slow pass over the Ruby's bow, then around her stern"><br><b>A closer look.</b> Over her bow first, then around her stern with its three blades.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="pictures/ruby-web.webp" width="100%" alt="A golden web closes around the Lexington, then snaps"><br><b>The Tholian web.</b> It spins itself around the Lexington, thread by thread. When it lets go, it snaps the same way.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/ruby-weapons.webp" alt="The Ruby fires her blue phasers, then a burning crystal that hits the Lexington's hull"><br><b>Phasers and a burning crystal.</b> Her heavy disruptor fires one long crystal, and it hits hard.</td>
+    <td><img src="pictures/ruby-damage.webp" alt="A photon torpedo hits the Ruby, and one of her blades splits into crystal needles"><br><b>The Lexington shoots back.</b> Tholian hulls are grown, not built. They don't bend or tear, they split along the grain into needles.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/ruby-end.webp" alt="A Ruby explodes and breaks into crystals"><br><b>One Ruby doesn't make it home.</b> Only Tholian ships break like this.</td>
+    <td><img src="pictures/ruby-warp.webp" alt="The Ruby's warp grilles light up, and she jumps to warp"><br><b>The other one does.</b> Her warp grilles light up, and she's gone.</td>
+  </tr>
+</table>
+
+I staged the fight, but everything was recorded in the running game, on its original engine. The weapons and the breaking blade are slowed down. In the video you'll also see her weapons hit the Lexington's shields. Those new shield hits come with my next build.
 
 ### The Grissom's rematch
 
@@ -584,6 +610,10 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - More ships!
 
 ## News
+
+### December 31, 2026
+
+- **[The Tholian Ruby has her own showcase now.](#the-tholian-ruby)** She meets the Lexington, and she brings her web.
 
 ### December 30, 2026
 
