@@ -19,7 +19,7 @@ Somebody on Reddit asked if there's a repo to follow. Now there is!
 > [!NOTE]
 > **Can I play it yet?** Not yet. There's no download and no code here for now, just pictures, two films and news. A playable demo is planned, and I'll post it here when it's ready. The new main menu and simulator had to come first, and those are in the game now. You'll need **your own copy of the original game** to run it.
 
-**On this page:** [The Third Side](#the-third-side) · [Before and after](#before-and-after) · [The Okinawa's Last Stand](#the-okinawas-last-stand) · [What's in the game today](#whats-in-the-game-today) · [What's next](#whats-next) · [News](#news) · [How to follow](#how-to-follow)
+**On this page:** [The Third Side](#the-third-side) · [Before and after](#before-and-after) · [The Okinawa's Last Stand](#the-okinawas-last-stand) · [How far along is it?](#how-far-along-is-it) · [What's in the game today](#whats-in-the-game-today) · [What's next](#whats-next) · [News](#news) · [How to follow](#how-to-follow)
 
 ## The Third Side
 
@@ -512,6 +512,36 @@ This was my first short film, made inside the game itself, about two minutes lon
 The Okinawa and the little science ship Grissom are on a quiet cruise when the Klingons spring an ambush. The Grissom loses an engine, so the Okinawa turns back alone to buy her time to escape. There's no dialogue, only sound effects, so turn the sound on.
 
 **[▶ Watch it on YouTube](https://youtu.be/CqKiNj1GPkU)**. *ENGAGE!*
+
+## How far along is it?
+
+✅ **Done:** it's in the game on my PC, but I may still be testing it.<br>
+🔧 **Partly done:** some of it is in the game, or I'm working on it right now.<br>
+⬜ **Not started**
+
+| Part of the game | Where it stands |
+|:--|:--|
+| ✅ **Phasers, torpedoes and disruptors** | New looks, new hits, and scorch marks that stay |
+| ✅ **Shields, explosions, warp and cloaking** | All of them look new |
+| ✅ **Tractor beams** | Every race has its own |
+| ✅ **Displays** | New for all six races, with order menus you can read |
+| ✅ **Controls and orders** | Mouse, WASD keys or gamepad, and orders for your crew and escorts |
+| ✅ **Your own battles** | Set them up in the simulator and save them for later |
+| 🔧 **Ships** | Seventeen are rebuilt, the rest still have their original look |
+| 🔧 **Stations** | Three are rebuilt |
+| 🔧 **Special weapons** | The Lexington's QCB, the Preax's radiation cannon and the Tholian web are new |
+| 🔧 **Menus** | All new, except for a few pages like multiplayer and the credits |
+| 🔧 **Stars and planets** | New stars, suns and black holes, and a green Qo'noS |
+| 🔧 **Space hazards** | Solar flares, a pulsar and black holes so far |
+| 🔧 **Enemy captains** | Romulan and Federation captains talk in a fight, and Klingons fight like Klingons |
+| 🔧 **Big battles** | They run faster now, but the biggest ones can still slow down |
+| 🔧 **First campaign mission** | All of its ships and stations are new, and I'm testing it |
+| 🔧 **Cutscenes** | I'm cleaning up the intro video first |
+| 🔧 **Playable demo** | Waiting for the first mission, but there's a draft installer already |
+| ⬜ **The other 24 campaign missions** | Still the original missions, but with my new ships in them |
+| ⬜ **Gas giants, rings and nebulae** | Still the original look |
+
+A reader suggested this table. Thank you!
 
 ## What's in the game today
 
