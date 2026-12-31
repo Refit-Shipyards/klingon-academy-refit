@@ -1,5 +1,7 @@
 # Mission fixes
 
+**Found, fixed and tested by [NateJ45](https://github.com/NateJ45). Thank you!**
+
 Fixes for bugs in Interplay's original mission scripts. Each one was **seen in the original game (1.0.2) by an automatic test**, before and after the fix.
 
 File names and line numbers refer to the official scripting package, from [KlingonAcademy.com, Modding Tools](https://www.klingonacademy.com/downloads/showcat.php?id=11).
