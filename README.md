@@ -73,7 +73,7 @@ In the before and after pictures, the original game is on top and mine is below.
 
 I started with the Okinawa, my favorite ship in the game. Seventeen ships have new models so far, if you count all four Clydesdales. Ten of them also have a [finer hull](#finer-hulls) now.
 
-The newest four are the Akula, the Excelsior, the original Constitution and the Tholian Ruby cruiser. The Akula has [a part of her own](#the-akula-then-and-now) below. Pictures of the other three are coming.
+The newest four are the Akula, the Excelsior, the original Constitution and the Tholian Ruby cruiser. The Akula has [a part of her own](#the-akula-then-and-now) below, and you can watch the Ruby [with sound on YouTube](https://youtu.be/gNjSCaBFAm0). Pictures of the other three are coming.
 
 <table>
   <tr valign="top">
@@ -335,7 +335,7 @@ In the original, photon torpedoes flew in a straight line and never turned. In t
 
 They also turn after a moving target, but gently: two degrees at most. In test battles, 88 percent of them hit instead of 80. They fly twice as far now, too. Both sides get the same torpedoes, and you can switch the curve and the homing off separately in the options.
 
-The straight start is brand new and comes with my next build. All shots are slowed down, except the ones marked "At game speed".
+All shots are slowed down, except the ones marked "At game speed".
 
 ### Plasma torpedoes
 
