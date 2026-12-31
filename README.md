@@ -71,9 +71,11 @@ In the before and after pictures, the original game is on top and mine is below.
 
 ### The ships
 
-I started with the Okinawa, my favorite ship in the game. Seventeen ships have new models so far, if you count all four Clydesdales. Ten of them also have a [finer hull](#finer-hulls) now.
+I started with the Okinawa, my favorite ship in the game. Nineteen ships have new models so far, if you count all four Clydesdales. Twelve of them also have a [finer hull](#finer-hulls) now.
 
-The newest four are the Akula, the Excelsior, the original Constitution and the Tholian Ruby cruiser. [The Akula](#the-akula-then-and-now) and [the Ruby](#the-tholian-ruby) each have a part of their own below. Pictures of the other two are coming.
+The newest two are the Emperor, a Klingon battlecruiser, and the Shuri, an Okinawa from before the refit. [The Akula](#the-akula-then-and-now) and [the Tholian Ruby](#the-tholian-ruby) each have a part of their own below. Pictures of the Excelsior, the original Constitution and the Shuri are coming.
+
+My Starfleet ships just got new letters, thrusters and phaser banks. Most of the pictures here are older than that. You can see the new look in [the first look at the next videos](#a-first-look-at-the-next-videos).
 
 <table>
   <tr valign="top">
@@ -83,6 +85,10 @@ The newest four are the Akula, the Excelsior, the original Constitution and the 
   <tr valign="top">
     <td><img src="pictures/ktinga.jpg" alt="K't'inga battlecruiser, before and after"><br><b>K't'inga battlecruiser.</b> New hull plating, a layered command section and a torpedo tube that glows.</td>
     <td><img src="pictures/bird-of-prey.jpg" alt="B'rel Bird of Prey, before and after"><br><b>B'rel Bird of Prey.</b> The feathers on her wings were a blurry picture. Now they're layered plates.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/emperor.jpg" alt="Emperor battlecruiser, before and after"><br><b>Emperor battlecruiser.</b> Her shape was made just for this game, so I kept it. She had 615 triangles, and now she has 67,928. Her wings have real plates, and her guns finally have barrels.</td>
+    <td><img src="pictures/emperor-stern.jpg" alt="The Emperor from behind, before and after"><br><b>The Emperor from behind.</b> Her engines glow brighter the faster she goes, and so does the red light on her hull. Knock them out, and it all goes dark.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/grissom.jpg" alt="U.S.S. Grissom, before and after"><br><b>U.S.S. Grissom.</b> The little science ship from <i>Star Trek III</i>, with rounder hulls, sharper windows and real shuttle doors.</td>
@@ -179,7 +185,7 @@ So now the mod takes a ship's outer hull away from the old engine and draws a mu
 
 The old engine still does all the rest: flying, weapons, hits, damage and cloaking.
 
-This started as a test with one ship. Now it's in the game, and **ten ships have a finer hull:** the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa, the Grissom, and now the four newest ships, too. The first six have more than 150,000 triangles each, with new hatches, vents and hull plates. In these pictures my earlier model is on top, and the finer hull is below.
+This started as a test with one ship. Now it's in the game, and **twelve ships have a finer hull:** the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa, the Grissom, and now the six newest ships, too. The first six have more than 150,000 triangles each, with new hatches, vents and hull plates. In these pictures my earlier model is on top, and the finer hull is below.
 
 <table>
   <tr valign="top">
@@ -249,7 +255,7 @@ The Tholians got one episode in the original series. Klingon Academy gave them a
   </tr>
 </table>
 
-I staged the fight, but everything was recorded in the running game, on its original engine. The weapons and the breaking blade are slowed down. In the video you'll also see her weapons hit the Lexington's shields. Those new shield hits come with my next build.
+I staged the fight, but everything was recorded in the running game, on its original engine. The weapons and the breaking blade are slowed down. In the video you'll also see her weapons hit the Lexington's shields.
 
 ### The Grissom's rematch
 
@@ -403,7 +409,7 @@ It's all filmed in the game, but I staged the flying for the camera. The clips r
     <td colspan="2"><img src="pictures/tractor-flow.webp" width="100%" alt="A K't'inga holds the Grissom with a tractor beam that flows without a break"><br><b>The Klingon beam keeps flowing.</b> It used to pull, pause and pull again. One of you on Reddit wanted it to flow all the time, and you were right! If you like the old pulls better, they're still in the options.<br><a href="https://youtu.be/kFI5KgbYNpc"><b>▶ Watch it with sound on YouTube</b></a></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="pictures/qcb.webp" width="100%" alt="The Lexington fires her QCB at a K't'inga"><br><b>The Lexington's QCB.</b> Her special weapon rides on a tractor beam: it grabs the target, then sends five pulses of plasma down the beam and all over the shields. In the original it was a plain green tube.</td>
+    <td colspan="2"><img src="pictures/qcb.webp" width="100%" alt="The Lexington fires her QCB at a K't'inga"><br><b>The Lexington's QCB.</b> That's her special weapon, the Quantum Carrier Wave. It rides on a tractor beam: it grabs the target, then sends five pulses of plasma down the beam and all over the shields. In the original it was a plain green tube.</td>
   </tr>
 </table>
 
@@ -485,6 +491,9 @@ The original was quite sparse when it came to dangers in space, so I'm adding so
   <tr>
     <td><img src="pictures/inside-a-flare.webp" width="100%" alt="The Lexington and a K't'inga inside a solar flare"><br><b>Inside a flare.</b> You can even fly through one. The fire tears at your shields, and without shields the bare hull burns.<br><a href="https://youtu.be/Mojzg2AOvSY"><b>▶ Watch it with sound on YouTube</b></a></td>
   </tr>
+  <tr>
+    <td><img src="pictures/flare-gas.webp" width="100%" alt="The camera turns around the Okinawa inside a solar flare, with thick gas in front of her and behind her"><br><b>And now it's real gas.</b> The inside of a flare used to be flat layers. Now there are thick clouds all around your ship, in front of her and behind her.</td>
+  </tr>
 </table>
 
 Nebulae, gas giants, asteroid belts and suns also break up your viewscreen, each in its own way.
@@ -553,18 +562,20 @@ The Okinawa and the little science ship Grissom are on a quiet cruise when the K
 | ✅ **Displays** | New for all six races, with order menus you can read |
 | ✅ **Controls and orders** | Mouse, WASD keys or gamepad, and orders for your crew and escorts |
 | ✅ **Your own battles** | Set them up in the simulator and save them for later |
-| 🔧 **Ships** | Seventeen are rebuilt, the rest still have their original look |
+| ✅ **Ship names** | Every ship in your own battles has her own name now |
+| 🔧 **Crew voices** | New bridge crews for Starfleet and the Romulans so far |
+| 🔧 **Ships** | Nineteen are rebuilt, the rest still have their original look |
 | 🔧 **Stations** | Three are rebuilt |
-| 🔧 **Special weapons** | The Lexington's QCB, the Preax's radiation cannon and the Tholian web are new |
+| 🔧 **Special weapons** | The Lexington's Quantum Carrier Wave, the Preax's radiation cannon and the Tholian web are new |
 | 🔧 **Menus** | All new, except for a few pages like multiplayer and the credits |
 | 🔧 **Stars and planets** | New stars, suns and black holes, and a green Qo'noS |
 | 🔧 **Space hazards** | Solar flares, a pulsar and black holes so far |
 | 🔧 **Enemy captains** | Romulan and Federation captains talk in a fight, and Klingons fight like Klingons |
 | 🔧 **Big battles** | They run faster now, but the biggest ones can still slow down |
 | 🔧 **First campaign mission** | All of its ships and stations are new, and I'm testing it |
+| 🔧 **The other 24 campaign missions** | Sixteen of them have bug fixes, but none of them are remastered yet |
 | 🔧 **Cutscenes** | I'm cleaning up the intro video first |
 | 🔧 **Playable demo** | Waiting for the first mission, but there's a draft installer already |
-| ⬜ **The other 24 campaign missions** | Still the original missions, but with my new ships in them |
 | ⬜ **Gas giants, rings and nebulae** | Still the original look |
 
 A reader suggested this table. Thank you!
@@ -573,19 +584,23 @@ A reader suggested this table. Thank you!
 
 It's still very much a work in progress, but everything on this list is already in the game on my PC.
 
-- **Seventeen rebuilt ships:** the Okinawa, the Lexington, the Grissom, the Akula, the Excelsior, the original Constitution, the K't'inga, the Bird of Prey, a jamming cruiser, the Preax, the Gladius, the Senator, the Tholian Ruby cruiser and the four Clydesdales. The rest of the fleet still has its original look for now.
-- **[Finer hulls](#finer-hulls)** for ten of them, far past the old polygon limit.
+- **Nineteen rebuilt ships:** the Okinawa, the Lexington, the Grissom, the Akula, the Excelsior, the original Constitution, the Shuri, the K't'inga, the Emperor, the Bird of Prey, a jamming cruiser, the Preax, the Gladius, the Senator, the Tholian Ruby cruiser and the four Clydesdales. The rest of the fleet still has its original look for now.
+- **[Finer hulls](#finer-hulls)** for twelve of them, far past the old polygon limit.
+- **A name for every ship:** no more battles with three ships of the same name. On my Starfleet ships you can read the name and number on the hull, too.
 - **Three rebuilt stations:** Regula I, a Klingon outpost and a Starfleet monitoring station, plus the sensor probes and mines around it.
 - **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
 - **[Photon torpedoes that curve](#photon-torpedoes-that-curve)**, turn after their target a little, and fly twice as far.
-- **New tractor beams**, a different one for each race, and a new look for the Lexington's special weapon, the QCB.
+- **New tractor beams**, a different one for each race, and a new look for the Lexington's special weapon, the Quantum Carrier Wave (QCB).
 - **New shields, explosions, warp jumps and cloaking.**
 - **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, new black holes, and space hazards that can catch you if you're too slow. Planets, suns and nebulae also shine on your ship now.
 - **New menus:** the main menu, the simulator, the loading screen, the pause menu, the options, the save page and the debriefing.
 - **New displays** for all six races, with order menus you can actually read and their own alert looks and sounds.
 - **Captains who talk back:** Romulan and Federation captains now speak up in the middle of a fight.
 - **Klingons who fight like Klingons:** they strike, turn away while they reload, and come back.
-- **New orders for your crew:** tell your helm which side to show, how close to fly and how bold to be. The engineer and the weapons officer have their own new panels, too.
+- **New bridge crews for Starfleet and the Romulans:** eight new voices each, from the captain to the communications officer. They answer your orders and tell you what's going on in the fight.
+- **New orders for your crew:** tell your helm which side to show, how close to fly and how bold to be. Every officer has a new panel now.
+- **Orders for your escorts:** send one ship or all of them to attack, defend, withdraw or form up.
+- **Bug fixes for seventeen campaign missions.** Some of them could get stuck and never end.
 - **Your own battles:** in the simulator you can set the distance, the positions and how the enemies arrive, and save it all for later.
 - **Easier controls:** fly with the mouse, WASD keys or a gamepad, with a camera that follows your target.
 
@@ -596,6 +611,8 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 **Working on it now**
 - Testing the first campaign mission from start to finish. All of its ships and stations are new now.
 - A cleaned-up intro video
+- [New showcase videos](#a-first-look-at-the-next-videos)
+- The Akula from before the refit
 - Finer hulls for more ships, the Bird of Prey and the Preax first
 
 **After that**
@@ -609,11 +626,33 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - New gas giants, rings and nebulae
 - More ships!
 
+### A first look at the next videos
+
+I'm getting ready to film two new fights. The Okinawa meets a Romulan Gladius, and the Lexington meets the Emperor. These are small test shots from the running game. The real videos will be full size, and they'll have sound.
+
+<p align="center"><img src="pictures/next-okinawa.jpg" width="100%" alt="Sixteen small shots of the U.S.S. Okinawa and her fight with a Romulan Gladius"></p>
+
+<p align="center"><img src="pictures/next-lexington.jpg" width="100%" alt="Sixteen small shots of the U.S.S. Lexington and her fight with the Klingon Emperor"></p>
+
+After that it's the original Constitution's turn. She gets to meet a Tholian Ruby.
+
 ## News
 
 ### December 31, 2026
 
 - **[The Tholian Ruby has her own showcase now.](#the-tholian-ruby)** She meets the Lexington, and she brings her web.
+- **[A first look at the next videos.](#a-first-look-at-the-next-videos)** The Okinawa meets a Gladius, and the Lexington meets the Emperor.
+- **Two more ships are rebuilt:** [the Emperor](#the-ships), a Klingon battlecruiser with four warp engines, and the Shuri, an Okinawa from before the refit.
+- **A new coat of paint for Starfleet.** Seven ships have new letters, thrusters and phaser banks. The refit ships look more like the films now, and the older ones more like the original series.
+- **Every ship has a name of her own** in your battles. On those seven you can read it on the hull, too.
+- **New bridge crews for Starfleet and the Romulans.** Eight voices each, with almost 500 lines per crew. Weapons and explosions get quieter while somebody talks, so you can hear them.
+- **Orders for your escorts.** Tell one ship or all of them to attack, defend, withdraw or form up.
+- **A new panel for every officer**, and your target stays the one you picked.
+- **Bugs fixed in seventeen campaign missions.** There were 29 of them in the original game. [NateJ45](https://github.com/NateJ45) found most of them or put me on the right track, thank you! Five are [written up here](https://github.com/Refit-Shipyards/klingon-academy-refit/blob/main/MISSION-FIXES.md).
+- **[Real gas inside a solar flare.](#space-hazards)** It's all around your ship now, not just flat layers.
+- **Big battles run faster again.** I flew one with sixteen ships for eleven minutes, and nothing crashed.
+
+I'm still testing most of this.
 
 ### December 30, 2026
 
