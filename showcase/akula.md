@@ -25,6 +25,6 @@ I staged the fight, but everything was recorded in the actual game, still runnin
 
 ---
 
-**More ships:** [The Excelsior](excelsior.md) · The Akula, then and now · [The Tholian Ruby](tholian-ruby.md) · [The Grissom's rematch](grissom.md) · [The Senator up close](senator.md) · [The Preax up close](preax.md) · [The Okinawa up close](okinawa.md) · [The Lexington up close](lexington.md)
+**More ships:** [The Lexington](lexington.md) · [The Okinawa](okinawa.md) · [The Excelsior](excelsior.md) · [The Tholian Ruby](tholian-ruby.md) · The Akula, then and now · [The Grissom's rematch](grissom.md) · [The Senator up close](senator.md) · [The Preax up close](preax.md)
 
 [← Back to the front page](../README.md)

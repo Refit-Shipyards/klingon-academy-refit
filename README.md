@@ -80,9 +80,9 @@ In the before and after pictures, the original game is on top and mine is below.
 
 I started with the Okinawa, my favorite ship in the game. Twenty ships have new models so far, if you count all four Clydesdales. Fifteen of them also have a [finer hull](#finer-hulls) now.
 
-The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Excelsior](showcase/excelsior.md), [the Akula](showcase/akula.md) and [the Tholian Ruby](showcase/tholian-ruby.md) each have [a page of their own](#ship-showcases) now.
+The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Lexington](showcase/lexington.md) and [the Okinawa](showcase/okinawa.md) have new videos, and eight ships have [a page of their own](#ship-showcases) now.
 
-My Starfleet ships just got new letters, thrusters and phaser banks, and the pictures here show them. The [finer hull](#finer-hulls) pictures and most of the clips on [the ship pages](#ship-showcases) are a little older.
+My Starfleet ships just got new letters, thrusters and phaser banks, and the pictures here show them. The [finer hull](#finer-hulls) pictures and some of the clips on [the ship pages](#ship-showcases) are a little older.
 
 #### Which version is in the game?
 
@@ -101,8 +101,8 @@ Nine of them only just got their newest version, so I'm still testing those.
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="pictures/okinawa.jpg" alt="U.S.S. Okinawa, before and after"><br><b>U.S.S. Okinawa.</b> Her windows, hatches and phaser mounts are real parts of the ship now, not just painted on. She even has a shuttle bay.</td>
-    <td width="50%"><img src="pictures/lexington.jpg" alt="U.S.S. Lexington, before and after"><br><b>U.S.S. Lexington.</b> Her class has only ever appeared in this game, so I kept its shape and added the detail it never had.</td>
+    <td width="50%"><img src="pictures/okinawa.jpg" alt="U.S.S. Okinawa, before and after"><br><b>U.S.S. Okinawa.</b> Her windows, hatches and phaser mounts are real parts of the ship now, not just painted on. She even has a shuttle bay. She has <a href="showcase/okinawa.md">a page of her own</a>, too.</td>
+    <td width="50%"><img src="pictures/lexington.jpg" alt="U.S.S. Lexington, before and after"><br><b>U.S.S. Lexington.</b> Her class has only ever appeared in this game, so I kept its shape and added the detail it never had. She has <a href="showcase/lexington.md">a page of her own</a>, too.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/excelsior.jpg" alt="U.S.S. Excelsior, before and after"><br><b>U.S.S. Excelsior.</b> She had 1,145 triangles, and now she has 161,559. She has <a href="showcase/excelsior.md">a page of her own</a>, too.</td>
@@ -144,8 +144,12 @@ Every ship here has a page of her own, with clips and close-ups. Click on one to
 
 <table>
   <tr valign="top">
-    <td width="50%"><a name="the-excelsior"></a><a href="showcase/excelsior.md"><img src="pictures/still-excelsior.jpg" width="100%" alt="The Excelsior and two Klingon Birds-of-Prey"></a><br><b><a href="showcase/excelsior.md">The Excelsior</a></b><br>Two cloaked Birds-of-Prey, and no help.<br><a href="https://youtu.be/u-Afl8IqwkE">▶ Watch it with sound on YouTube</a></td>
-    <td width="50%"><a name="the-tholian-ruby"></a><a href="showcase/tholian-ruby.md"><img src="pictures/still-ruby.jpg" width="100%" alt="A golden Tholian web around the Lexington"></a><br><b><a href="showcase/tholian-ruby.md">The Tholian Ruby</a></b><br>My first Tholian ship, and what her web is for.<br><a href="https://youtu.be/gNjSCaBFAm0">▶ Watch it with sound on YouTube</a></td>
+    <td width="50%"><a name="the-lexington-up-close"></a><a href="showcase/lexington.md"><img src="pictures/still-lexington.jpg" width="100%" alt="The Lexington hits a Klingon Emperor with her Quantum Carrier Wave"></a><br><b><a href="showcase/lexington.md">The Lexington</a></b><br>A cloaked Emperor meets her Quantum Carrier Wave.<br><a href="https://youtu.be/VwZ-5O8wwXg">▶ Watch it with sound on YouTube</a></td>
+    <td width="50%"><a name="the-okinawa-up-close"></a><a href="showcase/okinawa.md"><img src="pictures/still-okinawa.jpg" width="100%" alt="A Romulan Gladius in front of the Okinawa"></a><br><b><a href="showcase/okinawa.md">The Okinawa</a></b><br>My favorite ship, and a Romulan who picked the wrong one.<br><a href="https://youtu.be/2HcPxqFvNL0">▶ Watch it with sound on YouTube</a></td>
+  </tr>
+  <tr valign="top">
+    <td><a name="the-excelsior"></a><a href="showcase/excelsior.md"><img src="pictures/still-excelsior.jpg" width="100%" alt="The Excelsior and two Klingon Birds-of-Prey"></a><br><b><a href="showcase/excelsior.md">The Excelsior</a></b><br>Two cloaked Birds-of-Prey, and no help.<br><a href="https://youtu.be/u-Afl8IqwkE">▶ Watch it with sound on YouTube</a></td>
+    <td><a name="the-tholian-ruby"></a><a href="showcase/tholian-ruby.md"><img src="pictures/still-ruby.jpg" width="100%" alt="A golden Tholian web around the Lexington"></a><br><b><a href="showcase/tholian-ruby.md">The Tholian Ruby</a></b><br>My first Tholian ship, and what her web is for.<br><a href="https://youtu.be/gNjSCaBFAm0">▶ Watch it with sound on YouTube</a></td>
   </tr>
   <tr valign="top">
     <td><a name="the-akula-then-and-now"></a><a href="showcase/akula.md"><img src="pictures/still-akula.jpg" width="100%" alt="The Akula's saucer with her name and number"></a><br><b><a href="showcase/akula.md">The Akula, then and now</a></b><br>She never gets much love, so she got a full rebuild.<br><a href="https://youtu.be/aRaN6v2lfgw">▶ Watch it with sound on YouTube</a></td>
@@ -154,10 +158,6 @@ Every ship here has a page of her own, with clips and close-ups. Click on one to
   <tr valign="top">
     <td><a name="the-senator-up-close"></a><a href="showcase/senator.md"><img src="pictures/senator-sun.jpg" width="100%" alt="The Senator from behind, in front of a golden sun"></a><br><b><a href="showcase/senator.md">The Senator up close</a></b><br>A Romulan command cruiser, on her way to a golden sun.<br><a href="https://youtu.be/WsNcti4RUNg">▶ Watch it with sound on YouTube</a></td>
     <td><a name="the-preax-up-close"></a><a href="showcase/preax.md"><img src="pictures/still-preax.jpg" width="100%" alt="The feathers on the wings of the Preax"></a><br><b><a href="showcase/preax.md">The Preax up close</a></b><br>She decloaks and shows off her feathers.</td>
-  </tr>
-  <tr valign="top">
-    <td><a name="the-okinawa-up-close"></a><a href="showcase/okinawa.md"><img src="pictures/okinawa-blue-star.jpg" width="100%" alt="The U.S.S. Okinawa in front of a blue star"></a><br><b><a href="showcase/okinawa.md">The Okinawa up close</a></b><br>My favorite ship in the game.</td>
-    <td><a name="the-lexington-up-close"></a><a href="showcase/lexington.md"><img src="pictures/lexington-front.jpg" width="100%" alt="The U.S.S. Lexington from the front"></a><br><b><a href="showcase/lexington.md">The Lexington up close</a></b><br>From all sides, and with a chunk of her saucer blowing out.</td>
   </tr>
 </table>
 
@@ -370,13 +370,11 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - New gas giants, rings and nebulae
 - More ships!
 
-### A first look at the next videos
+<a name="a-first-look-at-the-next-videos"></a>
 
-I'm getting ready to film three new fights. The Okinawa meets a Romulan Gladius, the Lexington meets the Emperor, and the Kestral, the original Constitution, meets a Tholian Ruby. These are small test shots from the running game. The real videos will be full size, and they'll have sound.
+### The next video: the Kestral
 
-<p align="center"><img src="pictures/next-okinawa.jpg" width="100%" alt="Sixteen small shots of the U.S.S. Okinawa and her fight with a Romulan Gladius"></p>
-
-<p align="center"><img src="pictures/next-lexington.jpg" width="100%" alt="Sixteen small shots of the U.S.S. Lexington and her fight with the Klingon Emperor"></p>
+[The Lexington](showcase/lexington.md) and [the Okinawa](showcase/okinawa.md) have their videos now. Next up is the Kestral, the original Constitution, and she meets a Tholian Ruby. I'm holding her video back a little, because it shows the options pages, and those are getting a new look right now. These are small test shots from the running game.
 
 <p align="center"><img src="pictures/next-kestral.jpg" width="100%" alt="Twenty-five small shots of the U.S.S. Kestral, the looks you can change in the options, and her fight with a Tholian Ruby"></p>
 
@@ -384,6 +382,7 @@ I'm getting ready to film three new fights. The Okinawa meets a Romulan Gladius,
 
 ### January 1, 2027
 
+- **[The Lexington](showcase/lexington.md) and [the Okinawa](showcase/okinawa.md) have new showcases.** The Lexington answers a cloaked Emperor with her Quantum Carrier Wave, and a Romulan Gladius picks a fight with the Okinawa.
 - **[The Excelsior has her own showcase now.](showcase/excelsior.md)** Two cloaked Birds-of-Prey are waiting for her.
 - **New pictures of the ships, [before and after](#the-ships).** They show the newest models. The Excelsior, the Kestral, the Ajax and the Shuri are there for the first time, and eight ships open this page together.
 - **The showcases have [pages](#ship-showcases) of [their own](#weapons-effects-and-space) now,** so this page loads a lot faster.
