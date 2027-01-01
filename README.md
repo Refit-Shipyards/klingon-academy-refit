@@ -7,7 +7,8 @@
 **A fan remaster of *Star Trek: Klingon Academy*, running in the original game engine from 2000.**
 
 <p align="center">
-  <a href="https://youtu.be/QpniKrUC5EE"><img src="pictures/the-third-side.jpg" width="100%" alt="The Senator and the U.S.S. Lexington trade shots in front of a science station. Click to watch the film The Third Side."></a>
+  <img src="pictures/fleet.jpg" width="100%" alt="Eight Starfleet ships in front of a blue nebula, with the U.S.S. Excelsior in front. Around her are the Lexington, the Ajax, the Akula, the Shuri, the Grissom, the Okinawa and the Kestral.">
+  <br><i>Eight of my Starfleet ships together in the running game, with the Excelsior out front.</i>
 </p>
 
 Hey everyone, and welcome aboard! 🖖
@@ -22,6 +23,10 @@ Somebody on Reddit asked if there's a repo to follow. Now there is!
 **On this page:** [The Third Side](#the-third-side) · [Before and after](#before-and-after) · [Ship showcases](#ship-showcases) · [Weapons, effects and space](#weapons-effects-and-space) · [The Okinawa's Last Stand](#the-okinawas-last-stand) · [How far along is it?](#how-far-along-is-it) · [What's in the game today](#whats-in-the-game-today) · [What's next](#whats-next) · [News](#news) · [How to follow](#how-to-follow)
 
 ## The Third Side
+
+<p align="center">
+  <a href="https://youtu.be/QpniKrUC5EE"><img src="pictures/the-third-side.jpg" width="100%" alt="The Senator and the U.S.S. Lexington trade shots in front of a science station. Click to watch the film The Third Side."></a>
+</p>
 
 **The Third Side** is my second film, about four and a half minutes long, and this time they talk.
 
@@ -73,9 +78,9 @@ In the before and after pictures, the original game is on top and mine is below.
 
 I started with the Okinawa, my favorite ship in the game. Twenty ships have new models so far, if you count all four Clydesdales. Fifteen of them also have a [finer hull](#finer-hulls) now.
 
-The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Excelsior](showcase/excelsior.md), [the Akula](showcase/akula.md) and [the Tholian Ruby](showcase/tholian-ruby.md) each have [a page of their own](#ship-showcases) now. Pictures of the Shuri and the Ajax are coming.
+The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Excelsior](showcase/excelsior.md), [the Akula](showcase/akula.md) and [the Tholian Ruby](showcase/tholian-ruby.md) each have [a page of their own](#ship-showcases) now.
 
-My Starfleet ships just got new letters, thrusters and phaser banks. Most of the pictures here are older than that. You can see the new look on [the Excelsior](showcase/excelsior.md) and in [the first look at the next videos](#a-first-look-at-the-next-videos), and that's where you'll find the Kestral, the original Constitution, too.
+My Starfleet ships just got new letters, thrusters and phaser banks, and the pictures here show them. The [finer hull](#finer-hulls) pictures and most of the clips on [the ship pages](#ship-showcases) are a little older.
 
 #### Which version is in the game?
 
@@ -96,6 +101,14 @@ Nine of them only just got their newest version, so I'm still testing those.
   <tr valign="top">
     <td width="50%"><img src="pictures/okinawa.jpg" alt="U.S.S. Okinawa, before and after"><br><b>U.S.S. Okinawa.</b> Her windows, hatches and phaser mounts are real parts of the ship now, not just painted on. She even has a shuttle bay.</td>
     <td width="50%"><img src="pictures/lexington.jpg" alt="U.S.S. Lexington, before and after"><br><b>U.S.S. Lexington.</b> Her class has only ever appeared in this game, so I kept its shape and added the detail it never had.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/excelsior.jpg" alt="U.S.S. Excelsior, before and after"><br><b>U.S.S. Excelsior.</b> She had 1,145 triangles, and now she has 161,559. She has <a href="showcase/excelsior.md">a page of her own</a>, too.</td>
+    <td><img src="pictures/kestral.jpg" alt="U.S.S. Kestral, before and after"><br><b>U.S.S. Kestral.</b> The original Constitution class. The red domes on her engines glow, and there are turning blades inside.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/ajax.jpg" alt="U.S.S. Ajax, before and after"><br><b>U.S.S. Ajax.</b> The Akula from before the refit, with one engine above the saucer and one below. Only the lower one carries her number, just like in 2000.</td>
+    <td><img src="pictures/shuri.jpg" alt="U.S.S. Shuri, from ahead and from behind"><br><b>U.S.S. Shuri.</b> The Okinawa from before the refit. She wasn't in the original game. She's all new.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/ktinga.jpg" alt="K't'inga battlecruiser, before and after"><br><b>K't'inga battlecruiser.</b> New hull plating, a layered command section and a torpedo tube that glows.</td>
@@ -370,6 +383,7 @@ I'm getting ready to film three new fights. The Okinawa meets a Romulan Gladius,
 ### January 1, 2027
 
 - **[The Excelsior has her own showcase now.](showcase/excelsior.md)** Two cloaked Birds-of-Prey are waiting for her.
+- **New pictures of the ships, [before and after](#the-ships).** They show the newest models. The Excelsior, the Kestral, the Ajax and the Shuri are there for the first time, and eight ships open this page together.
 - **The showcases have [pages](#ship-showcases) of [their own](#weapons-effects-and-space) now,** so this page loads a lot faster.
 
 ### December 31, 2026
