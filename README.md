@@ -84,6 +84,13 @@ The newest three are the Emperor, a Klingon battlecruiser, and two ships from be
 
 My Starfleet ships just got new letters, thrusters and phaser banks, and the pictures here show them. The [finer hull](#finer-hulls) pictures and some of the clips on [the ship pages](#ship-showcases) are a little older.
 
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/starfleet-ships.jpg" alt="The eight Starfleet ships with their names, numbers and classes: Excelsior, Lexington, Akula, Okinawa, Grissom, Kestral, Shuri and Ajax"><br><b>All eight Starfleet ships</b> with their names.</td>
+    <td width="50%"><img src="pictures/what-is-new.jpg" alt="Close-ups of the new phaser banks, thrusters, names and numbers, the Lexington's upper deck and the Okinawa's bridge"><br><b>What's new,</b> up close.</td>
+  </tr>
+</table>
+
 #### Which version is in the game?
 
 Every ship has a version number. It goes up as I work on her, so the Okinawa has the highest one. I started with her, and I keep finding things to make better! These are the models in my game right now:

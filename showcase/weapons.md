@@ -49,6 +49,10 @@ Every kind of weapon hits the shields in its own way. Phasers sizzle, disruptor 
   </tr>
 </table>
 
+<img src="../pictures/in-action.jpg" width="100%" alt="The Akula's phasers against a K't'inga, the Okinawa's photon torpedo, a hit on the Grissom's shields and the Excelsior's thrusters">
+
+**Ships in action.**
+
 ---
 
 **More pages:** Weapons and effects · [Torpedoes](torpedoes.md) · [Tractor beams](tractor-beams.md) · [Space](space.md) · [Black holes](black-holes.md) · [Space hazards](space-hazards.md)

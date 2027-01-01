@@ -21,6 +21,10 @@ The Akula never gets much love, so she got a full rebuild. Then I sent her strai
   </tr>
 </table>
 
+<img src="../pictures/akula-sheet.jpg" width="100%" alt="The U.S.S. Akula from five sides, with close-ups of a phaser bank and a thruster plate">
+
+**The Akula from all sides.**
+
 I staged the fight, but everything was recorded in the actual game, still running on its original engine. The thrusters, the phasers and the torpedo launch are slowed down.
 
 ---
