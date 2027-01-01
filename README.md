@@ -213,17 +213,33 @@ This started as a test with one ship. Now it's in the game, and **fifteen ships 
 
 If you like the simpler hulls better, you can switch the finer ones off in the options.
 
-### The stress test
+<a name="the-stress-test"></a>
 
-I put 14 high-polygon ships in one battle, seven against seven, to see how much the old engine from 2000 can take.
+### The stress tests
+
+How much can the old engine from 2000 take? These are recordings of my own screen while I was playing, so you can see the new displays, too. The small number at the top left is the frame rate.
+
+#### 16 ships and a solar flare
+
+The Excelsior had a bit of a bad day: she narrowly missed a solar flare, only to get blown up anyway. It's eight against eight beside a sun that throws out flares, and we get two of them before she goes.
+
+**[▶ Watch it with sound on YouTube](https://youtu.be/lg4AoBECZ1w)**
+
+<p align="center"><img src="pictures/stress-test-2.webp" width="100%" alt="A solar flare just misses the Excelsior, her engines tear off, and she blows up beside a K't'inga"></p>
+
+It averaged about 54 frames a second on my old Core i7-2600K with an RTX 3060, and dipped to about 20 for a few seconds at a time. I think I've found the cause of those dips: the burn marks that weapons leave on a hull. When a part breaks off, the marks around it have to be cut to the new edge, and the game waits while that happens. I'm testing a fix.
+
+This is also the first video with the new bridge crews, starting with the Federation.
+
+#### The first one, with 14 ships
+
+I put 14 high-polygon ships in one battle, seven against seven.
 
 **[▶ Watch the whole battle on YouTube](https://youtu.be/Cyo6KD4TYn8)**
 
 <p align="center"><img src="pictures/stress-test.webp" width="100%" alt="The Lexington fights a Senator and a Gladius in a battle with 14 ships"></p>
 
 There were a few dips, with some stretches in the 40s and the lowest at about 30, but it stayed playable the whole way through. Over twelve minutes it ran at about 57 frames a second on average.
-
-This is my own screen while I was playing, so you can see the new displays, too. The small number at the top left is the frame rate.
 
 ### The stations
 
@@ -330,7 +346,7 @@ The Okinawa and the little science ship Grissom are on a quiet cruise when the K
 | 🔧 **Stars and planets** | New stars, suns and black holes, and a green Qo'noS |
 | 🔧 **Space hazards** | Solar flares, a pulsar and black holes so far |
 | 🔧 **Enemy captains** | Romulan and Federation captains talk in a fight, and Klingons fight like Klingons |
-| 🔧 **Big battles** | Sixteen ships in one battle run well in my tests, but it can still slow down when most of them are on the screen |
+| 🔧 **Big battles** | [Sixteen ships in one battle](#the-stress-tests) averaged about 54 frames a second on my old PC, with some dips that I'm working on |
 | 🔧 **First campaign mission** | All of its ships and stations are new, and I'm testing it |
 | 🔧 **The other 24 campaign missions** | Sixteen of them have bug fixes, but none of them are remastered yet |
 | 🔧 **Cutscenes** | I'm cleaning up the intro video first |
@@ -391,6 +407,9 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 ### January 1, 2027
 
+- **[A second stress test, with 16 ships and a solar flare.](#the-stress-tests)** The Excelsior had a bit of a bad day.
+- **Steering doesn't hold up the fight anymore.** Enemy captains, crew calls and the music used to pause while you held a steering key down. That was my bug, and it's fixed.
+- **More keys to choose from.** The Keys page in the options draws a keyboard now and lights up the keys that are still free.
 - **[The Kestral has her own showcase now.](showcase/kestral.md)** Pick her torpedoes, pick a Tholian web, and then a Ruby picks a fight.
 - **[The menus got better.](#the-menus)** The buttons are easier to read and lit from behind, and the simulator sets up your battle in two steps.
 - **[The buttons on the displays light up, too](#the-displays)**, a little differently for each race.
@@ -431,7 +450,7 @@ I'm still testing most of this.
 - **[The Akula is in the game.](showcase/akula.md)** She got a full rebuild, with shuttle bays, new thrusters and a finer hull.
 - **Three more ships:** the Excelsior, the original Constitution, and the Ruby cruiser, my first Tholian ship. Pictures are coming.
 - **[Photon torpedoes curve now](showcase/torpedoes.md#photon-torpedoes-that-curve)**, turn after their target a little, and fly twice as far.
-- **[A stress test with 14 ships](#the-stress-test)** in one battle. Big battles run faster now.
+- **[A stress test with 14 ships](#the-stress-tests)** in one battle. Big battles run faster now.
 - **Klingons fight like Klingons.** They strike, turn away while they reload, and come back.
 - **New orders** for the helm, the engineer and the weapons officer, each with a panel of their own.
 - **Gamepad support**, and battles you can set up and save in the simulator.
