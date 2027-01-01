@@ -4,6 +4,8 @@
 
 # Klingon Academy: Refit
 
+*Inspired by a future in which anyone could step onto a holodeck and bring their imagination to life.*
+
 **A fan remaster of *Star Trek: Klingon Academy*, running in the original game engine from 2000.**
 
 <p align="center">
