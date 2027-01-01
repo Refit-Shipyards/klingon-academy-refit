@@ -376,6 +376,8 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 [The Lexington](showcase/lexington.md) and [the Okinawa](showcase/okinawa.md) have their videos now. Next up is the Kestral, the original Constitution, and she meets a Tholian Ruby. These pictures are from her video, all from the running game.
 
+**[▶ Watch it with sound on YouTube](https://youtu.be/vsHXNGGPvmE)**
+
 <p align="center"><img src="pictures/next-kestral.jpg" width="100%" alt="Twenty-five small shots of the U.S.S. Kestral, the looks you can change in the options, and her fight with a Tholian Ruby"></p>
 
 ## News
