@@ -73,9 +73,9 @@ In the before and after pictures, the original game is on top and mine is below.
 
 I started with the Okinawa, my favorite ship in the game. Twenty ships have new models so far, if you count all four Clydesdales. Fifteen of them also have a [finer hull](#finer-hulls) now.
 
-The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Akula](#the-akula-then-and-now) and [the Tholian Ruby](#the-tholian-ruby) each have a part of their own below. Pictures of the Excelsior, the Shuri and the Ajax are coming.
+The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Excelsior](#the-excelsior), [the Akula](#the-akula-then-and-now) and [the Tholian Ruby](#the-tholian-ruby) each have a part of their own below. Pictures of the Shuri and the Ajax are coming.
 
-My Starfleet ships just got new letters, thrusters and phaser banks. Most of the pictures here are older than that. You can see the new look in [the first look at the next videos](#a-first-look-at-the-next-videos), and that's where you'll find the Kestral, the original Constitution, too.
+My Starfleet ships just got new letters, thrusters and phaser banks. Most of the pictures here are older than that. You can see the new look on [the Excelsior](#the-excelsior) and in [the first look at the next videos](#a-first-look-at-the-next-videos), and that's where you'll find the Kestral, the original Constitution, too.
 
 #### Which version is in the game?
 
@@ -222,6 +222,35 @@ This started as a test with one ship. Now it's in the game, and **fifteen ships 
 </table>
 
 If you like the simpler hulls better, you can switch the finer ones off in the options.
+
+### The Excelsior
+
+In *Star Trek VI*, Sulu brought the Excelsior in just in time to help finish off a cloaked Bird-of-Prey. This time she gets two of them, and no help.
+
+**[▶ Watch it with sound on YouTube](https://youtu.be/u-Afl8IqwkE)**
+
+<table>
+  <tr valign="top">
+    <td width="50%"><img src="pictures/excelsior-turn.webp" alt="The Excelsior turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,145 triangles. Mine has 161,559.</td>
+    <td width="50%"><img src="pictures/excelsior-pass.webp" alt="A slow pass over the Excelsior's saucer, then a climb past her shuttle bay to the impulse engines"><br><b>A closer look.</b> Over her saucer, then past the shuttle bay and up to her impulse engines.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="pictures/excelsior-bow.webp" width="100%" alt="The bow of the Excelsior's lower hull, with the blue deflector and the torpedo tubes above it"><br><b>Her deflector and torpedo tubes.</b> I went back to the filming model for the details, and I spent much of an afternoon on just this part of her. The two tubes sit right above the deflector.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/excelsior-thrusters.webp" alt="The Excelsior turns with her thrusters firing"><br><b>Her thrusters.</b> They lie flush with the plating now. Most of my other Starfleet ships got the same.</td>
+    <td><img src="pictures/excelsior-decloak.webp" alt="Two Klingon Birds-of-Prey drop their cloaks and fire on the Excelsior's shields"><br><b>Here they come.</b> Two Birds-of-Prey drop their cloaks, and her shields take the first hits.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/excelsior-weapons.webp" alt="The Excelsior fires her phasers at both Birds-of-Prey, then a photon torpedo"><br><b>She fires back.</b> One phaser shot for each of them, then a photon torpedo. Her phaser banks are ball turrets.</td>
+    <td><img src="pictures/excelsior-damage.webp" alt="A torpedo hits the Excelsior's saucer and tears a big piece out of the rim"><br><b>Battle damage.</b> They get a good piece of her saucer.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="pictures/excelsior-end.webp" width="100%" alt="A Bird-of-Prey explodes, then the damaged Excelsior jumps to warp"><br><b>Time to go.</b> A Bird-of-Prey blows up, and the Excelsior jumps to warp with that piece still missing.</td>
+  </tr>
+</table>
+
+I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedo launch are slowed down. This is version 1.4 of her.
 
 ### The Akula, then and now
 
@@ -650,6 +679,10 @@ I'm getting ready to film three new fights. The Okinawa meets a Romulan Gladius,
 <p align="center"><img src="pictures/next-kestral.jpg" width="100%" alt="Twenty-five small shots of the U.S.S. Kestral, the looks you can change in the options, and her fight with a Tholian Ruby"></p>
 
 ## News
+
+### January 1, 2027
+
+- **[The Excelsior has her own showcase now.](#the-excelsior)** Two cloaked Birds-of-Prey are waiting for her.
 
 ### December 31, 2026
 
