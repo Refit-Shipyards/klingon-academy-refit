@@ -71,11 +71,26 @@ In the before and after pictures, the original game is on top and mine is below.
 
 ### The ships
 
-I started with the Okinawa, my favorite ship in the game. Nineteen ships have new models so far, if you count all four Clydesdales. Twelve of them also have a [finer hull](#finer-hulls) now.
+I started with the Okinawa, my favorite ship in the game. Twenty ships have new models so far, if you count all four Clydesdales. Fifteen of them also have a [finer hull](#finer-hulls) now.
 
-The newest two are the Emperor, a Klingon battlecruiser, and the Shuri, an Okinawa from before the refit. [The Akula](#the-akula-then-and-now) and [the Tholian Ruby](#the-tholian-ruby) each have a part of their own below. Pictures of the Excelsior, the original Constitution and the Shuri are coming.
+The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Akula](#the-akula-then-and-now) and [the Tholian Ruby](#the-tholian-ruby) each have a part of their own below. Pictures of the Excelsior, the Shuri and the Ajax are coming.
 
-My Starfleet ships just got new letters, thrusters and phaser banks. Most of the pictures here are older than that. You can see the new look in [the first look at the next videos](#a-first-look-at-the-next-videos).
+My Starfleet ships just got new letters, thrusters and phaser banks. Most of the pictures here are older than that. You can see the new look in [the first look at the next videos](#a-first-look-at-the-next-videos), and that's where you'll find the Kestral, the original Constitution, too.
+
+#### Which version is in the game?
+
+Every ship has a version number. It goes up as I work on her, so the Okinawa has the highest one. I started with her, and I keep finding things to make better! These are the models in my game right now:
+
+| | Ships and their versions |
+|:--|:--|
+| **Starfleet, movie era** | Okinawa **3.3**, Lexington **1.9**, Grissom **1.6**, Excelsior **1.4**, Akula **1.2** |
+| **Starfleet, before the refit** | Kestral **1.6**, Shuri **1.2**, Ajax **1.0** |
+| **Starfleet freighters** | all four Clydesdales **1.0** |
+| **Klingon** | K't'inga **1.6**, Bird of Prey **1.2.1**, Emperor **1.1**, jamming cruiser **1.0** |
+| **Romulan** | Preax **1.3**, Gladius **1.2**, Senator **1.1** |
+| **Tholian** | Ruby **1.0** |
+
+Nine of them only just got their newest version, so I'm still testing those.
 
 <table>
   <tr valign="top">
@@ -185,7 +200,7 @@ So now the mod takes a ship's outer hull away from the old engine and draws a mu
 
 The old engine still does all the rest: flying, weapons, hits, damage and cloaking.
 
-This started as a test with one ship. Now it's in the game, and **twelve ships have a finer hull:** the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa, the Grissom, and now the six newest ships, too. The first six have more than 150,000 triangles each, with new hatches, vents and hull plates. In these pictures my earlier model is on top, and the finer hull is below.
+This started as a test with one ship. Now it's in the game, and **fifteen ships have a finer hull.** Only the jamming cruiser and the four Clydesdales don't have one yet. The first six were the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa and the Grissom. They have more than 150,000 triangles each, with new hatches, vents and hull plates. In these pictures my earlier model is on top, and the finer hull is below.
 
 <table>
   <tr valign="top">
@@ -403,7 +418,7 @@ It's all filmed in the game, but I staged the flying for the camera. The clips r
   </tr>
   <tr valign="top">
     <td><img src="pictures/tractor-then-now.webp" alt="The original tractor beam and the new one, one after the other"><br><b>Then and now.</b> The beam from 2000, then mine.</td>
-    <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> Twelve ships have theirs so far: the Lexington, the Okinawa, the Grissom, the K't'inga, the B'rel, the Senator, the Gladius, the Preax and the four newest ones. The others will get them one by one.</td>
+    <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> Sixteen ships have theirs now. That's every rebuilt ship except the four Clydesdales.</td>
   </tr>
   <tr>
     <td colspan="2"><img src="pictures/tractor-flow.webp" width="100%" alt="A K't'inga holds the Grissom with a tractor beam that flows without a break"><br><b>The Klingon beam keeps flowing.</b> It used to pull, pause and pull again. One of you on Reddit wanted it to flow all the time, and you were right! If you like the old pulls better, they're still in the options.<br><a href="https://youtu.be/kFI5KgbYNpc"><b>▶ Watch it with sound on YouTube</b></a></td>
@@ -564,7 +579,7 @@ The Okinawa and the little science ship Grissom are on a quiet cruise when the K
 | ✅ **Your own battles** | Set them up in the simulator and save them for later |
 | ✅ **Ship names** | Every ship in your own battles has her own name now |
 | 🔧 **Crew voices** | New bridge crews for Starfleet and the Romulans so far |
-| 🔧 **Ships** | Nineteen are rebuilt, the rest still have their original look |
+| 🔧 **Ships** | Twenty are rebuilt, the rest still have their original look |
 | 🔧 **Stations** | Three are rebuilt |
 | 🔧 **Special weapons** | The Lexington's Quantum Carrier Wave, the Preax's radiation cannon and the Tholian web are new |
 | 🔧 **Menus** | All new, except for a few pages like multiplayer and the credits |
@@ -584,8 +599,8 @@ A reader suggested this table. Thank you!
 
 It's still very much a work in progress, but everything on this list is already in the game on my PC.
 
-- **Nineteen rebuilt ships:** the Okinawa, the Lexington, the Grissom, the Akula, the Excelsior, the original Constitution, the Shuri, the K't'inga, the Emperor, the Bird of Prey, a jamming cruiser, the Preax, the Gladius, the Senator, the Tholian Ruby cruiser and the four Clydesdales. The rest of the fleet still has its original look for now.
-- **[Finer hulls](#finer-hulls)** for twelve of them, far past the old polygon limit.
+- **[Twenty rebuilt ships](#which-version-is-in-the-game):** the Okinawa, the Lexington, the Grissom, the Akula, the Excelsior, the original Constitution, the Shuri, the Ajax, the K't'inga, the Emperor, the Bird of Prey, a jamming cruiser, the Preax, the Gladius, the Senator, the Tholian Ruby cruiser and the four Clydesdales. The rest of the fleet still has its original look for now.
+- **[Finer hulls](#finer-hulls)** for fifteen of them, far past the old polygon limit.
 - **A name for every ship:** no more battles with three ships of the same name. On my Starfleet ships you can read the name and number on the hull, too.
 - **Three rebuilt stations:** Regula I, a Klingon outpost and a Starfleet monitoring station, plus the sensor probes and mines around it.
 - **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
@@ -612,8 +627,6 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - Testing the first campaign mission from start to finish. All of its ships and stations are new now.
 - A cleaned-up intro video
 - [New showcase videos](#a-first-look-at-the-next-videos)
-- The Akula from before the refit
-- Finer hulls for more ships, the Bird of Prey and the Preax first
 
 **After that**
 - **A playable demo**
@@ -628,13 +641,11 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 ### A first look at the next videos
 
-I'm getting ready to film two new fights. The Okinawa meets a Romulan Gladius, and the Lexington meets the Emperor. These are small test shots from the running game. The real videos will be full size, and they'll have sound.
+I'm getting ready to film three new fights. The Okinawa meets a Romulan Gladius, the Lexington meets the Emperor, and the Kestral, the original Constitution, meets a Tholian Ruby. These are small test shots from the running game. The real videos will be full size, and they'll have sound.
 
 <p align="center"><img src="pictures/next-okinawa.jpg" width="100%" alt="Sixteen small shots of the U.S.S. Okinawa and her fight with a Romulan Gladius"></p>
 
 <p align="center"><img src="pictures/next-lexington.jpg" width="100%" alt="Sixteen small shots of the U.S.S. Lexington and her fight with the Klingon Emperor"></p>
-
-After that it's the original Constitution's turn. She gets to meet a Tholian Ruby.
 
 <p align="center"><img src="pictures/next-kestral.jpg" width="100%" alt="Twenty-five small shots of the U.S.S. Kestral, the looks you can change in the options, and her fight with a Tholian Ruby"></p>
 
@@ -643,8 +654,10 @@ After that it's the original Constitution's turn. She gets to meet a Tholian Rub
 ### December 31, 2026
 
 - **[The Tholian Ruby has her own showcase now.](#the-tholian-ruby)** She meets the Lexington, and she brings her web.
-- **[A first look at the next videos.](#a-first-look-at-the-next-videos)** The Okinawa meets a Gladius, and the Lexington meets the Emperor.
-- **Two more ships are rebuilt:** [the Emperor](#the-ships), a Klingon battlecruiser with four warp engines, and the Shuri, an Okinawa from before the refit.
+- **[A first look at the next videos.](#a-first-look-at-the-next-videos)** The Okinawa meets a Gladius, the Lexington meets the Emperor, and the Kestral meets a Tholian Ruby.
+- **Three more ships are rebuilt:** [the Emperor](#the-ships), a Klingon battlecruiser with four warp engines, and two ships from before the refit, the Shuri and the Ajax.
+- **Finer hulls for the Bird of Prey and the Preax.** The Bird of Prey still moves her wings, of course.
+- **Now you can see [which version of each ship](#which-version-is-in-the-game) is in the game.**
 - **A new coat of paint for Starfleet.** Seven ships have new letters, thrusters and phaser banks. The refit ships look more like the films now, and the older ones more like the original series.
 - **Every ship has a name of her own** in your battles. On those seven you can read it on the hull, too.
 - **New bridge crews for Starfleet and the Romulans.** Eight voices each, with almost 500 lines per crew. Weapons and explosions get quieter while somebody talks, so you can hear them.
