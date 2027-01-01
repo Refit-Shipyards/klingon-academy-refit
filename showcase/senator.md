@@ -20,6 +20,6 @@
 
 ---
 
-**More ships:** [The Lexington](lexington.md) · [The Okinawa](okinawa.md) · [The Excelsior](excelsior.md) · [The Tholian Ruby](tholian-ruby.md) · [The Akula, then and now](akula.md) · [The Grissom's rematch](grissom.md) · The Senator up close · [The Preax up close](preax.md)
+**More ships:** [The Kestral](kestral.md) · [The Lexington](lexington.md) · [The Okinawa](okinawa.md) · [The Excelsior](excelsior.md) · [The Tholian Ruby](tholian-ruby.md) · [The Akula, then and now](akula.md) · [The Grissom's rematch](grissom.md) · The Senator up close · [The Preax up close](preax.md)
 
 [← Back to the front page](../README.md)

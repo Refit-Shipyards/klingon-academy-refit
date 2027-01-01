@@ -8,6 +8,6 @@ She decloaks, shows off her feathers, and then her red belly.
 
 ---
 
-**More ships:** [The Lexington](lexington.md) · [The Okinawa](okinawa.md) · [The Excelsior](excelsior.md) · [The Tholian Ruby](tholian-ruby.md) · [The Akula, then and now](akula.md) · [The Grissom's rematch](grissom.md) · [The Senator up close](senator.md) · The Preax up close
+**More ships:** [The Kestral](kestral.md) · [The Lexington](lexington.md) · [The Okinawa](okinawa.md) · [The Excelsior](excelsior.md) · [The Tholian Ruby](tholian-ruby.md) · [The Akula, then and now](akula.md) · [The Grissom's rematch](grissom.md) · [The Senator up close](senator.md) · The Preax up close
 
 [← Back to the front page](../README.md)

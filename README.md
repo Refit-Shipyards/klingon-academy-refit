@@ -80,7 +80,7 @@ In the before and after pictures, the original game is on top and mine is below.
 
 I started with the Okinawa, my favorite ship in the game. Twenty ships have new models so far, if you count all four Clydesdales. Fifteen of them also have a [finer hull](#finer-hulls) now.
 
-The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Lexington](showcase/lexington.md) and [the Okinawa](showcase/okinawa.md) have new videos, and eight ships have [a page of their own](#ship-showcases) now.
+The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Kestral](showcase/kestral.md) is the newest one with a showcase, and nine ships have [a page of their own](#ship-showcases) now.
 
 My Starfleet ships just got new letters, thrusters and phaser banks, and the pictures here show them. The [finer hull](#finer-hulls) pictures and some of the clips on [the ship pages](#ship-showcases) are a little older.
 
@@ -97,7 +97,7 @@ Every ship has a version number. It goes up as I work on her, so the Okinawa has
 
 | | Ships and their versions |
 |:--|:--|
-| **Starfleet, movie era** | Okinawa **3.3**, Lexington **1.9**, Grissom **1.6**, Excelsior **1.4**, Akula **1.2** |
+| **Starfleet, movie era** | Okinawa **3.3**, Lexington **1.9**, Grissom **1.6**, Excelsior **1.5**, Akula **1.2** |
 | **Starfleet, before the refit** | Kestral **1.6**, Shuri **1.2**, Ajax **1.0** |
 | **Starfleet freighters** | all four Clydesdales **1.0** |
 | **Klingon** | K't'inga **1.6**, Bird of Prey **1.2.1**, Emperor **1.1**, jamming cruiser **1.0** |
@@ -112,8 +112,8 @@ Nine of them only just got their newest version, so I'm still testing those.
     <td width="50%"><img src="pictures/lexington.jpg" alt="U.S.S. Lexington, before and after"><br><b>U.S.S. Lexington.</b> Her class has only ever appeared in this game, so I kept its shape and added the detail it never had. She has <a href="showcase/lexington.md">a page of her own</a>, too.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/excelsior.jpg" alt="U.S.S. Excelsior, before and after"><br><b>U.S.S. Excelsior.</b> She had 1,145 triangles, and now she has 161,559. She has <a href="showcase/excelsior.md">a page of her own</a>, too.</td>
-    <td><img src="pictures/kestral.jpg" alt="U.S.S. Kestral, before and after"><br><b>U.S.S. Kestral.</b> The original Constitution class. The red domes on her engines glow, and there are turning blades inside. Her design takes a very slight influence from <i>Strange New Worlds</i>. I've always thought the ships of the 1960s series would look better with some congruency across the eras.</td>
+    <td><img src="pictures/excelsior.jpg" alt="U.S.S. Excelsior, before and after"><br><b>U.S.S. Excelsior.</b> She had 1,145 triangles, and now she has 161,567. She has <a href="showcase/excelsior.md">a page of her own</a>, too.</td>
+    <td><img src="pictures/kestral.jpg" alt="U.S.S. Kestral, before and after"><br><b>U.S.S. Kestral.</b> The original Constitution class. The red domes on her engines glow, and there are turning blades inside. Her design takes a very slight influence from <i>Strange New Worlds</i>. I've always thought the ships of the 1960s series would look better with some congruency across the eras. She has <a href="showcase/kestral.md">a page of her own</a>, too.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/ajax.jpg" alt="U.S.S. Ajax, before and after"><br><b>U.S.S. Ajax.</b> The Akula from before the refit, with one engine above the saucer and one below. Only the lower one carries her number, just like in 2000.</td>
@@ -150,6 +150,9 @@ Nine of them only just got their newest version, so I'm still testing those.
 Every ship here has a page of her own, with clips and close-ups. Click on one to go there.
 
 <table>
+  <tr>
+    <td colspan="2"><a name="the-kestral"></a><a name="a-first-look-at-the-next-videos"></a><a name="the-next-video-the-kestral"></a><a href="showcase/kestral.md"><img src="pictures/still-kestral.jpg" width="100%" alt="A Tholian Ruby fires on the Kestral's shields"></a><br><b><a href="showcase/kestral.md">The Kestral</a></b><br>Pick her torpedoes, pick a Tholian web, and then the fight starts.<br><a href="https://youtu.be/vsHXNGGPvmE">▶ Watch it with sound on YouTube</a></td>
+  </tr>
   <tr valign="top">
     <td width="50%"><a name="the-lexington-up-close"></a><a href="showcase/lexington.md"><img src="pictures/still-lexington.jpg" width="100%" alt="The Lexington hits a Klingon Emperor with her Quantum Carrier Wave"></a><br><b><a href="showcase/lexington.md">The Lexington</a></b><br>A cloaked Emperor meets her Quantum Carrier Wave.<br><a href="https://youtu.be/VwZ-5O8wwXg">▶ Watch it with sound on YouTube</a></td>
     <td width="50%"><a name="the-okinawa-up-close"></a><a href="showcase/okinawa.md"><img src="pictures/still-okinawa.jpg" width="100%" alt="A Romulan Gladius in front of the Okinawa"></a><br><b><a href="showcase/okinawa.md">The Okinawa</a></b><br>My favorite ship, and a Romulan who picked the wrong one.<br><a href="https://youtu.be/2HcPxqFvNL0">▶ Watch it with sound on YouTube</a></td>
@@ -263,8 +266,8 @@ These have pages of their own, too.
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="pictures/displays.jpg" alt="The displays, before and after"><br><b>Displays you can read.</b> See the tiny text at the lower left of the old picture? That's the order menu. Now you can actually read it.</td>
-    <td width="50%"><img src="pictures/six-races.jpg" alt="The new displays of all six races"><br><b>Six races.</b> Klingon, Starfleet, Romulan, Gorn, Sha'kurian and Tholian each have their own style.</td>
+    <td width="50%"><img src="pictures/displays.jpg" alt="The displays, before and after"><br><b>Displays you can read.</b> See the tiny text at the lower left of the old picture? That's the order menu. Now you can actually read it, and the buttons light up.</td>
+    <td width="50%"><img src="pictures/six-races.jpg" alt="The new displays of all six races"><br><b>Six races.</b> Klingon, Starfleet, Romulan, Gorn, Sha'kurian and Tholian each have their own style. Even the light in the buttons is different.</td>
   </tr>
 </table>
 
@@ -276,16 +279,19 @@ These have pages of their own, too.
 
 ### The menus
 
-The first things you see, and then something you can play with. The save page and the debriefing after a mission have the new look, too.
+The first things you see, and then something you can play with. The buttons are slanted plates now, like the ones on the old Klingon bridge, and they're lit from behind. The save page and the debriefing after a mission have the new look, too.
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="pictures/main-menu.jpg" alt="The main menu, before and after"><br><b>Main menu.</b> A new steel emblem, and buttons you can read. Under them, a line tells you what each one does.</td>
+    <td width="50%"><img src="pictures/main-menu.jpg" alt="The main menu, before and after"><br><b>Main menu.</b> A new steel emblem, and buttons you can read. The one you point at lights up, and a line under them tells you what it does.</td>
     <td width="50%"><img src="pictures/simulator.jpg" alt="The simulator, before and after"><br><b>Simulator.</b> Pick a ship from any race and turn her around with the mouse. Put up to eight ships on each side, choose your battlefield, and fight.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/loading-screen.jpg" alt="The loading screen, before and after"><br><b>Loading screen.</b> It shows the battlefield you picked, with your ship and the enemy's in front of it. The newest pictures are real shots from the game.</td>
-    <td><img src="pictures/pause-and-options.jpg" alt="The new pause menu and options"><br><b>Pause menu and options.</b> Every setting tells you what it does. If you like the original torpedoes or shields better, you can switch back to them here.</td>
+    <td><img src="pictures/pause-and-options.jpg" alt="The new pause menu and options"><br><b>Pause menu and options.</b> Every setting tells you what it does. If you like the original torpedoes or shields better, you can switch back to them here. Under Extras there are new looks to pick from, too.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="pictures/battle-setup.jpg" width="100%" alt="The first step of the simulator: distance, positions, the shape both sides are in, and how the enemies arrive"><br><b>Your kind of battle.</b> This is the first step in the simulator now. You decide how far apart you start, who sits behind whom, what shape both sides are in, and how the enemies arrive. Then you pick the ships. You can save a battle and fly it again later.</td>
   </tr>
 </table>
 
@@ -309,22 +315,22 @@ The Okinawa and the little science ship Grissom are on a quiet cruise when the K
 
 | Part of the game | Where it stands |
 |:--|:--|
-| ✅ **Phasers, torpedoes and disruptors** | New looks, new hits, and scorch marks that stay |
+| ✅ **Phasers, torpedoes and disruptors** | New looks, new hits, and scorch marks that stay. The 1960s torpedoes are there, too |
 | ✅ **Shields, explosions, warp and cloaking** | All of them look new |
 | ✅ **Tractor beams** | Every race has its own |
-| ✅ **Displays** | New for all six races, with order menus you can read |
+| ✅ **Displays** | New for all six races, with order menus you can read and buttons that light up |
 | ✅ **Controls and orders** | Mouse, WASD keys or gamepad, and orders for your crew and escorts |
-| ✅ **Your own battles** | Set them up in the simulator and save them for later |
+| ✅ **Your own battles** | Set them up in the simulator in two steps, and save them for later |
 | ✅ **Ship names** | Every ship in your own battles has her own name now |
 | 🔧 **Crew voices** | New bridge crews for Starfleet and the Romulans so far |
 | 🔧 **Ships** | Twenty are rebuilt, the rest still have their original look |
 | 🔧 **Stations** | Three are rebuilt |
-| 🔧 **Special weapons** | The Lexington's Quantum Carrier Wave, the Preax's radiation cannon and the Tholian web are new |
+| 🔧 **Special weapons** | The Lexington's Quantum Carrier Wave, the Emperor's Shield Breaker, the Preax's radiation cannon and the Tholian web are new |
 | 🔧 **Menus** | All new, except for a few pages like multiplayer and the credits |
 | 🔧 **Stars and planets** | New stars, suns and black holes, and a green Qo'noS |
 | 🔧 **Space hazards** | Solar flares, a pulsar and black holes so far |
 | 🔧 **Enemy captains** | Romulan and Federation captains talk in a fight, and Klingons fight like Klingons |
-| 🔧 **Big battles** | They run faster now, but the biggest ones can still slow down |
+| 🔧 **Big battles** | Sixteen ships in one battle run well in my tests, but it can still slow down when most of them are on the screen |
 | 🔧 **First campaign mission** | All of its ships and stations are new, and I'm testing it |
 | 🔧 **The other 24 campaign missions** | Sixteen of them have bug fixes, but none of them are remastered yet |
 | 🔧 **Cutscenes** | I'm cleaning up the intro video first |
@@ -343,18 +349,21 @@ It's still very much a work in progress, but everything on this list is already 
 - **Three rebuilt stations:** Regula I, a Klingon outpost and a Starfleet monitoring station, plus the sensor probes and mines around it.
 - **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
 - **[Photon torpedoes that curve](showcase/torpedoes.md#photon-torpedoes-that-curve)**, turn after their target a little, and fly twice as far.
-- **New tractor beams**, a different one for each race, and a new look for the Lexington's special weapon, the Quantum Carrier Wave (QCB).
+- **Your choice of looks:** pick the classic torpedoes of the 1960s series for the older ships, phasers that sweep across the target, or one of three Tholian webs.
+- **New tractor beams**, a different one for each race.
+- **New special weapons:** the Lexington's Quantum Carrier Wave (QCB) and the Emperor's Shield Breaker have a new look and new sounds.
 - **New shields, explosions, warp jumps and cloaking.**
 - **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, new black holes, and space hazards that can catch you if you're too slow. Planets, suns and nebulae also shine on your ship now.
 - **New menus:** the main menu, the simulator, the loading screen, the pause menu, the options, the save page and the debriefing.
-- **New displays** for all six races, with order menus you can actually read and their own alert looks and sounds.
+- **New displays** for all six races, with order menus you can actually read, buttons that light up, and their own alert looks and sounds.
+- **A last look at your ship:** if you lose her, you see it from the outside now, and the ship that got her is right there, too.
 - **Captains who talk back:** Romulan and Federation captains now speak up in the middle of a fight.
 - **Klingons who fight like Klingons:** they strike, turn away while they reload, and come back.
 - **New bridge crews for Starfleet and the Romulans:** eight new voices each, from the captain to the communications officer. They answer your orders and tell you what's going on in the fight.
 - **New orders for your crew:** tell your helm which side to show, how close to fly and how bold to be. Every officer has a new panel now.
 - **Orders for your escorts:** send one ship or all of them to attack, defend, withdraw or form up.
 - **Bug fixes for seventeen campaign missions.** Some of them could get stuck and never end.
-- **Your own battles:** in the simulator you can set the distance, the positions and how the enemies arrive, and save it all for later.
+- **Your own battles:** in the simulator you first set the distance, the positions and how the enemies arrive, then you pick the ships. You can save it all for later.
 - **Easier controls:** fly with the mouse, WASD keys or a gamepad, with a camera that follows your target.
 
 ## What's next
@@ -364,7 +373,8 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 **Working on it now**
 - Testing the first campaign mission from start to finish. All of its ships and stations are new now.
 - A cleaned-up intro video
-- [New showcase videos](#a-first-look-at-the-next-videos)
+- More showcase videos
+- Making the really big battles run faster
 
 **After that**
 - **A playable demo**
@@ -377,24 +387,25 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - New gas giants, rings and nebulae
 - More ships!
 
-<a name="a-first-look-at-the-next-videos"></a>
-
-### The next video: the Kestral
-
-[The Lexington](showcase/lexington.md) and [the Okinawa](showcase/okinawa.md) have their videos now. Next up is the Kestral, the original Constitution, and she meets a Tholian Ruby. These pictures are from her video, all from the running game.
-
-**[▶ Watch it with sound on YouTube](https://youtu.be/vsHXNGGPvmE)**
-
-<p align="center"><img src="pictures/next-kestral.jpg" width="100%" alt="Twenty-five small shots of the U.S.S. Kestral, the looks you can change in the options, and her fight with a Tholian Ruby"></p>
-
 ## News
 
 ### January 1, 2027
 
+- **[The Kestral has her own showcase now.](showcase/kestral.md)** Pick her torpedoes, pick a Tholian web, and then a Ruby picks a fight.
+- **[The menus got better.](#the-menus)** The buttons are easier to read and lit from behind, and the simulator sets up your battle in two steps.
+- **[The buttons on the displays light up, too](#the-displays)**, a little differently for each race.
+- **Classic torpedoes and sweeping phasers.** They're two new choices in the options, under Extras.
+- **A last look at your ship.** If you lose her, you see it from the outside now, and the ship that got her is right there, too.
+- **The Emperor's Shield Breaker** has a new look and new sounds.
+- **Cleaner hull plates for the Excelsior.** She's at version 1.5 now.
+- **Brighter solar flares, and glowing plasma around the black holes.**
+- **Big battles hold up better.** Five in a row with sixteen ships each, and nothing crashed.
 - **[The Lexington](showcase/lexington.md) and [the Okinawa](showcase/okinawa.md) have new showcases.** The Lexington answers a cloaked Emperor with her Quantum Carrier Wave, and a Romulan Gladius picks a fight with the Okinawa.
 - **[The Excelsior has her own showcase now.](showcase/excelsior.md)** Two cloaked Birds-of-Prey are waiting for her.
 - **New pictures of the ships, [before and after](#the-ships).** They show the newest models. The Excelsior, the Kestral, the Ajax and the Shuri are there for the first time, and eight ships open this page together.
 - **The showcases have [pages](#ship-showcases) of [their own](#weapons-effects-and-space) now,** so this page loads a lot faster.
+
+I'm still testing most of this.
 
 ### December 31, 2026
 

@@ -22,6 +22,8 @@ They also turn after a moving target, but gently: two degrees at most. In test b
 
 All shots are slowed down, except the ones marked "At game speed".
 
+**Want the classic ones?** The ships from before the refit can fire the torpedoes of the 1960s series, blue-white or red. [The Kestral shows them off.](kestral.md)
+
 ## Plasma torpedoes
 
 The Romulans fire these in three sizes: gold is light, violet is medium and green is heavy. The first three clips are in slow motion.

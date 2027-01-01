@@ -12,7 +12,7 @@ The Tholians got one episode in the original series. Klingon Academy gave them a
     <td width="50%"><img src="../pictures/ruby-pass.webp" alt="A slow pass over the Ruby's bow, then around her stern"><br><b>A closer look.</b> Over her bow first, then around her stern with its three blades.</td>
   </tr>
   <tr>
-    <td colspan="2"><img src="../pictures/ruby-web.webp" width="100%" alt="A golden web closes around the Lexington, then snaps"><br><b>The Tholian web.</b> It spins itself around the Lexington, thread by thread. When it lets go, it snaps the same way.</td>
+    <td colspan="2"><img src="../pictures/ruby-web.webp" width="100%" alt="A golden web closes around the Lexington, then snaps"><br><b>The Tholian web.</b> It spins itself around the Lexington, thread by thread. When it lets go, it snaps the same way. There are two more looks to pick from now, and you can see all three on <a href="kestral.md">the Kestral's page</a>.</td>
   </tr>
   <tr valign="top">
     <td><img src="../pictures/ruby-weapons.webp" alt="The Ruby fires her blue phasers, then a burning crystal that hits the Lexington's hull"><br><b>Phasers and a burning crystal.</b> Her heavy disruptor fires one long crystal, and it hits hard.</td>
@@ -28,6 +28,6 @@ I staged the fight, but everything was recorded in the running game, on its orig
 
 ---
 
-**More ships:** [The Lexington](lexington.md) · [The Okinawa](okinawa.md) · [The Excelsior](excelsior.md) · The Tholian Ruby · [The Akula, then and now](akula.md) · [The Grissom's rematch](grissom.md) · [The Senator up close](senator.md) · [The Preax up close](preax.md)
+**More ships:** [The Kestral](kestral.md) · [The Lexington](lexington.md) · [The Okinawa](okinawa.md) · [The Excelsior](excelsior.md) · The Tholian Ruby · [The Akula, then and now](akula.md) · [The Grissom's rematch](grissom.md) · [The Senator up close](senator.md) · [The Preax up close](preax.md)
 
 [← Back to the front page](../README.md)

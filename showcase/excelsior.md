@@ -27,10 +27,10 @@ In *Star Trek VI*, Sulu brought the Excelsior in just in time to help finish off
   </tr>
 </table>
 
-I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedo launch are slowed down. This is version 1.4 of her.
+I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedo launch are slowed down. This is version 1.4 of her. Version 1.5 is in the game now, with cleaner lines on her hull plates.
 
 ---
 
-**More ships:** [The Lexington](lexington.md) · [The Okinawa](okinawa.md) · The Excelsior · [The Tholian Ruby](tholian-ruby.md) · [The Akula, then and now](akula.md) · [The Grissom's rematch](grissom.md) · [The Senator up close](senator.md) · [The Preax up close](preax.md)
+**More ships:** [The Kestral](kestral.md) · [The Lexington](lexington.md) · [The Okinawa](okinawa.md) · The Excelsior · [The Tholian Ruby](tholian-ruby.md) · [The Akula, then and now](akula.md) · [The Grissom's rematch](grissom.md) · [The Senator up close](senator.md) · [The Preax up close](preax.md)
 
 [← Back to the front page](../README.md)
