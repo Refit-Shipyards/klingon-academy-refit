@@ -104,7 +104,7 @@ Nine of them only just got their newest version, so I'm still testing those.
   </tr>
   <tr valign="top">
     <td><img src="pictures/excelsior.jpg" alt="U.S.S. Excelsior, before and after"><br><b>U.S.S. Excelsior.</b> She had 1,145 triangles, and now she has 161,559. She has <a href="showcase/excelsior.md">a page of her own</a>, too.</td>
-    <td><img src="pictures/kestral.jpg" alt="U.S.S. Kestral, before and after"><br><b>U.S.S. Kestral.</b> The original Constitution class. The red domes on her engines glow, and there are turning blades inside.</td>
+    <td><img src="pictures/kestral.jpg" alt="U.S.S. Kestral, before and after"><br><b>U.S.S. Kestral.</b> The original Constitution class. The red domes on her engines glow, and there are turning blades inside. Her design takes a very slight influence from <i>Strange New Worlds</i>. I've always thought the ships of the 1960s series would look better with some congruency across the eras.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/ajax.jpg" alt="U.S.S. Ajax, before and after"><br><b>U.S.S. Ajax.</b> The Akula from before the refit, with one engine above the saucer and one below. Only the lower one carries her number, just like in 2000.</td>
