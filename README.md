@@ -19,7 +19,7 @@ Somebody on Reddit asked if there's a repo to follow. Now there is!
 > [!NOTE]
 > **Can I play it yet?** Not yet. There's no download and no code here for now, just pictures, two films and news. A playable demo is planned, and I'll post it here when it's ready. The new main menu and simulator had to come first, and those are in the game now. You'll need **your own copy of the original game** to run it.
 
-**On this page:** [The Third Side](#the-third-side) · [Before and after](#before-and-after) · [The Okinawa's Last Stand](#the-okinawas-last-stand) · [How far along is it?](#how-far-along-is-it) · [What's in the game today](#whats-in-the-game-today) · [What's next](#whats-next) · [News](#news) · [How to follow](#how-to-follow)
+**On this page:** [The Third Side](#the-third-side) · [Before and after](#before-and-after) · [Ship showcases](#ship-showcases) · [Weapons, effects and space](#weapons-effects-and-space) · [The Okinawa's Last Stand](#the-okinawas-last-stand) · [How far along is it?](#how-far-along-is-it) · [What's in the game today](#whats-in-the-game-today) · [What's next](#whats-next) · [News](#news) · [How to follow](#how-to-follow)
 
 ## The Third Side
 
@@ -73,9 +73,9 @@ In the before and after pictures, the original game is on top and mine is below.
 
 I started with the Okinawa, my favorite ship in the game. Twenty ships have new models so far, if you count all four Clydesdales. Fifteen of them also have a [finer hull](#finer-hulls) now.
 
-The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Excelsior](#the-excelsior), [the Akula](#the-akula-then-and-now) and [the Tholian Ruby](#the-tholian-ruby) each have a part of their own below. Pictures of the Shuri and the Ajax are coming.
+The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Excelsior](showcase/excelsior.md), [the Akula](showcase/akula.md) and [the Tholian Ruby](showcase/tholian-ruby.md) each have [a page of their own](#ship-showcases) now. Pictures of the Shuri and the Ajax are coming.
 
-My Starfleet ships just got new letters, thrusters and phaser banks. Most of the pictures here are older than that. You can see the new look on [the Excelsior](#the-excelsior) and in [the first look at the next videos](#a-first-look-at-the-next-videos), and that's where you'll find the Kestral, the original Constitution, too.
+My Starfleet ships just got new letters, thrusters and phaser banks. Most of the pictures here are older than that. You can see the new look on [the Excelsior](showcase/excelsior.md) and in [the first look at the next videos](#a-first-look-at-the-next-videos), and that's where you'll find the Kestral, the original Constitution, too.
 
 #### Which version is in the game?
 
@@ -123,63 +123,28 @@ Nine of them only just got their newest version, so I'm still testing those.
   </tr>
 </table>
 
-#### The Senator up close
+### Ship showcases
 
-**[▶ Watch it with sound on YouTube](https://youtu.be/WsNcti4RUNg)**
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/senator-sun.jpg" alt="The Senator from behind, in front of a golden sun"><br>From behind, on her way to a golden sun.</td>
-    <td width="50%"><img src="pictures/senator-neck.jpg" alt="The neck and the lit windows of the Senator"><br>Along her neck, where somebody is still up.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/senator-cloak.webp" alt="The Senator decloaks behind a K't'inga"><br>She decloaks behind a K't'inga.</td>
-    <td><img src="pictures/senator-plasma.webp" alt="The Senator fires a plasma torpedo at the K't'inga"><br>And then she says hello. The launch is in slow motion.</td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="pictures/senator-engines.webp" width="100%" alt="The Senator's warp nacelle and impulse engine: the original, mine, and the lines of the new model"><br><b>Her engines, then and now.</b> First a warp nacelle, then the impulse engine. You see the original from 2000, then mine, then the lines of the new model.<br><a href="https://youtu.be/Lpr-GTbZ8XY"><b>▶ Watch it with sound on YouTube</b></a></td>
-  </tr>
-</table>
-
-#### The Preax up close
-
-<p align="center"><img src="pictures/preax-showcase.webp" width="100%" alt="The Preax decloaks, then a slow pass over her feathers and her red belly"></p>
-
-She decloaks, shows off her feathers, and then her red belly.
-
-#### The Okinawa up close
+Every ship here has a page of her own, with clips and close-ups. Click on one to go there.
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="pictures/okinawa-blue-star.jpg" alt="The U.S.S. Okinawa in front of a blue star"><br>In front of a blue star, with her thrusters firing.</td>
-    <td width="50%"><img src="pictures/okinawa-qonos.jpg" alt="The U.S.S. Okinawa passing Qo'noS"><br>Passing Qo'noS on the day side.</td>
+    <td width="50%"><a name="the-excelsior"></a><a href="showcase/excelsior.md"><img src="pictures/still-excelsior.jpg" width="100%" alt="The Excelsior and two Klingon Birds-of-Prey"></a><br><b><a href="showcase/excelsior.md">The Excelsior</a></b><br>Two cloaked Birds-of-Prey, and no help.<br><a href="https://youtu.be/u-Afl8IqwkE">▶ Watch it with sound on YouTube</a></td>
+    <td width="50%"><a name="the-tholian-ruby"></a><a href="showcase/tholian-ruby.md"><img src="pictures/still-ruby.jpg" width="100%" alt="A golden Tholian web around the Lexington"></a><br><b><a href="showcase/tholian-ruby.md">The Tholian Ruby</a></b><br>My first Tholian ship, and what her web is for.<br><a href="https://youtu.be/gNjSCaBFAm0">▶ Watch it with sound on YouTube</a></td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/okinawa-duel.jpg" alt="The U.S.S. Okinawa and a K't'inga firing at each other"><br>Trading shots with a K't'inga.</td>
-    <td><img src="pictures/okinawa-name.jpg" alt="The name and number of the U.S.S. Okinawa"><br>Her name and number, lit by her own lamps.</td>
+    <td><a name="the-akula-then-and-now"></a><a href="showcase/akula.md"><img src="pictures/still-akula.jpg" width="100%" alt="The Akula's saucer with her name and number"></a><br><b><a href="showcase/akula.md">The Akula, then and now</a></b><br>She never gets much love, so she got a full rebuild.<br><a href="https://youtu.be/aRaN6v2lfgw">▶ Watch it with sound on YouTube</a></td>
+    <td><a name="the-grissoms-rematch"></a><a href="showcase/grissom.md"><img src="pictures/still-grissom.jpg" width="100%" alt="A Bird of Prey fires at the Grissom"></a><br><b><a href="showcase/grissom.md">The Grissom's rematch</a></b><br>A Bird of Prey against the little science ship.<br><a href="https://youtu.be/5LlogNIIH6I">▶ Watch it with sound on YouTube</a></td>
+  </tr>
+  <tr valign="top">
+    <td><a name="the-senator-up-close"></a><a href="showcase/senator.md"><img src="pictures/senator-sun.jpg" width="100%" alt="The Senator from behind, in front of a golden sun"></a><br><b><a href="showcase/senator.md">The Senator up close</a></b><br>A Romulan command cruiser, on her way to a golden sun.<br><a href="https://youtu.be/WsNcti4RUNg">▶ Watch it with sound on YouTube</a></td>
+    <td><a name="the-preax-up-close"></a><a href="showcase/preax.md"><img src="pictures/still-preax.jpg" width="100%" alt="The feathers on the wings of the Preax"></a><br><b><a href="showcase/preax.md">The Preax up close</a></b><br>She decloaks and shows off her feathers.</td>
+  </tr>
+  <tr valign="top">
+    <td><a name="the-okinawa-up-close"></a><a href="showcase/okinawa.md"><img src="pictures/okinawa-blue-star.jpg" width="100%" alt="The U.S.S. Okinawa in front of a blue star"></a><br><b><a href="showcase/okinawa.md">The Okinawa up close</a></b><br>My favorite ship in the game.</td>
+    <td><a name="the-lexington-up-close"></a><a href="showcase/lexington.md"><img src="pictures/lexington-front.jpg" width="100%" alt="The U.S.S. Lexington from the front"></a><br><b><a href="showcase/lexington.md">The Lexington up close</a></b><br>From all sides, and with a chunk of her saucer blowing out.</td>
   </tr>
 </table>
-
-#### The Lexington up close
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/lexington-front.jpg" alt="The U.S.S. Lexington from the front"><br>From the front, with her name and number lit up.</td>
-    <td width="50%"><img src="pictures/lexington-behind.jpg" alt="The U.S.S. Lexington from behind"><br>From behind, with the impulse engines, both nacelles and her shuttle bay doors.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/lexington-below.jpg" alt="The U.S.S. Lexington from below"><br>From below in a turn, with the deflector and thrusters glowing.</td>
-    <td><img src="pictures/lexington-damage.jpg" alt="The U.S.S. Lexington losing a piece of her saucer"><br>A chunk of her saucer blowing out.</td>
-  </tr>
-</table>
-
-<details>
-<summary><b>Small details:</b> the blinking lights</summary>
-<br>
-<p align="center"><img src="pictures/lamps.jpg" width="70%" alt="Blinking lights on the Lexington, the Okinawa and the Klingon outpost, before and after"></p>
-
-They used to be small loose shapes floating over the hull. Now they're real lamps, on the ships with a finer hull, the Clydesdales, Regula I and the Klingon outpost.
-</details>
 
 ### Finer hulls
 
@@ -223,112 +188,6 @@ This started as a test with one ship. Now it's in the game, and **fifteen ships 
 
 If you like the simpler hulls better, you can switch the finer ones off in the options.
 
-### The Excelsior
-
-In *Star Trek VI*, Sulu brought the Excelsior in just in time to help finish off a cloaked Bird-of-Prey. This time she gets two of them, and no help.
-
-**[▶ Watch it with sound on YouTube](https://youtu.be/u-Afl8IqwkE)**
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/excelsior-turn.webp" alt="The Excelsior turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,145 triangles. Mine has 161,559.</td>
-    <td width="50%"><img src="pictures/excelsior-pass.webp" alt="A slow pass over the Excelsior's saucer, then a climb past her shuttle bay to the impulse engines"><br><b>A closer look.</b> Over her saucer, then past the shuttle bay and up to her impulse engines.</td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="pictures/excelsior-bow.webp" width="100%" alt="The bow of the Excelsior's lower hull, with the blue deflector and the torpedo tubes above it"><br><b>Her deflector and torpedo tubes.</b> I went back to the filming model for the details, and I spent much of an afternoon on just this part of her. The two tubes sit right above the deflector.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/excelsior-thrusters.webp" alt="The Excelsior turns with her thrusters firing"><br><b>Her thrusters.</b> They lie flush with the plating now. Most of my other Starfleet ships got the same.</td>
-    <td><img src="pictures/excelsior-decloak.webp" alt="Two Klingon Birds-of-Prey drop their cloaks and fire on the Excelsior's shields"><br><b>Here they come.</b> Two Birds-of-Prey drop their cloaks, and her shields take the first hits.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/excelsior-weapons.webp" alt="The Excelsior fires her phasers at both Birds-of-Prey, then a photon torpedo"><br><b>She fires back.</b> One phaser shot for each of them, then a photon torpedo. Her phaser banks are ball turrets.</td>
-    <td><img src="pictures/excelsior-damage.webp" alt="A torpedo hits the Excelsior's saucer and tears a big piece out of the rim"><br><b>Battle damage.</b> They get a good piece of her saucer.</td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="pictures/excelsior-end.webp" width="100%" alt="A Bird-of-Prey explodes, then the damaged Excelsior jumps to warp"><br><b>Time to go.</b> A Bird-of-Prey blows up, and the Excelsior jumps to warp with that piece still missing.</td>
-  </tr>
-</table>
-
-I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedo launch are slowed down. This is version 1.4 of her.
-
-### The Akula, then and now
-
-The Akula never gets much love, so she got a full rebuild. Then I sent her straight into a scrap with a K't'inga.
-
-**[▶ Watch it with sound on YouTube](https://youtu.be/aRaN6v2lfgw)**
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/akula-turn.webp" alt="The Akula turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,211 triangles. Mine has 82,270.</td>
-    <td width="50%"><img src="pictures/akula-pass.webp" alt="A slow pass over the Akula's saucer, then past her impulse engine and shuttle bay"><br><b>A closer look.</b> Over her name, then around to the impulse engine. She has shuttle bays now, too.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/akula-thrusters.webp" alt="The Akula in a hard turn with her thrusters firing"><br><b>A hard turn.</b> Her new thrusters fire on the saucer and on both nacelles.</td>
-    <td><img src="pictures/akula-fight.webp" alt="A K't'inga fires on the Akula's shields, and she fires back with phasers and a photon torpedo"><br><b>The K't'inga starts it.</b> The Akula answers with her aft phasers and a photon torpedo. Those phasers finally sit on the torpedo pod, instead of floating behind it.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/akula-damage.webp" alt="A torpedo tears the Akula's bow open, then the K't'inga explodes"><br><b>That one hurt.</b> A torpedo tears her bow open, but she still blows the K't'inga up.</td>
-    <td><img src="pictures/akula-warp.webp" alt="The Akula's warp grilles light up, and she jumps to warp"><br><b>Time to go.</b> Her warp grilles light up, and she jumps to warp.</td>
-  </tr>
-</table>
-
-I staged the fight, but everything was recorded in the actual game, still running on its original engine. The thrusters, the phasers and the torpedo launch are slowed down.
-
-### The Tholian Ruby
-
-The Tholians got one episode in the original series. Klingon Academy gave them a whole fleet, and this is their Ruby cruiser. She's my first Tholian ship, and the Lexington is about to learn what a Tholian web is for.
-
-**[▶ Watch it with sound on YouTube](https://youtu.be/gNjSCaBFAm0)**
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/ruby-turn.webp" alt="The Tholian Ruby turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 730 triangles. Mine has 43,920.</td>
-    <td width="50%"><img src="pictures/ruby-pass.webp" alt="A slow pass over the Ruby's bow, then around her stern"><br><b>A closer look.</b> Over her bow first, then around her stern with its three blades.</td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="pictures/ruby-web.webp" width="100%" alt="A golden web closes around the Lexington, then snaps"><br><b>The Tholian web.</b> It spins itself around the Lexington, thread by thread. When it lets go, it snaps the same way.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/ruby-weapons.webp" alt="The Ruby fires her blue phasers, then a burning crystal that hits the Lexington's hull"><br><b>Phasers and a burning crystal.</b> Her heavy disruptor fires one long crystal, and it hits hard.</td>
-    <td><img src="pictures/ruby-damage.webp" alt="A photon torpedo hits the Ruby, and one of her blades splits into crystal needles"><br><b>The Lexington shoots back.</b> Tholian hulls are grown, not built. They don't bend or tear, they split along the grain into needles.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/ruby-end.webp" alt="A Ruby explodes and breaks into crystals"><br><b>One Ruby doesn't make it home.</b> Only Tholian ships break like this.</td>
-    <td><img src="pictures/ruby-warp.webp" alt="The Ruby's warp grilles light up, and she jumps to warp"><br><b>The other one does.</b> Her warp grilles light up, and she's gone.</td>
-  </tr>
-</table>
-
-I staged the fight, but everything was recorded in the running game, on its original engine. The weapons and the breaking blade are slowed down. In the video you'll also see her weapons hit the Lexington's shields.
-
-### The Grissom's rematch
-
-In *Star Trek III*, one shot from a Bird of Prey was enough to finish the Grissom. I thought she deserved a rematch.
-
-**[▶ Watch it with sound on YouTube](https://youtu.be/5LlogNIIH6I)**
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/grissom-turn.webp" alt="The Grissom turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,399 triangles. Mine has 175,149.</td>
-    <td width="50%"><img src="pictures/grissom-pass.webp" alt="A slow pass over the Grissom's saucer and engineering deck"><br><b>A closer look.</b> Over her name, the dome and the engineering deck.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/grissom-ambush.webp" alt="A Bird of Prey decloaks behind the Grissom and fires on her shields"><br><b>Company!</b> A Bird of Prey decloaks right behind her and opens fire. But this time, her shields hold.</td>
-    <td><img src="pictures/grissom-fights-back.webp" alt="The Grissom fires phasers and a photon torpedo at the Bird of Prey"><br><b>She fires back.</b> First her phasers, then a photon torpedo.</td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="pictures/grissom-damage.webp" width="100%" alt="A torpedo hits the Grissom, and plasma vents from a hole in her engineering deck"><br><b>She takes a hit, too.</b> Her engineering deck is torn open, and plasma vents into space. Holes in the finer hulls look a lot better now.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/grissom-tractor.webp" alt="The Grissom's tractor emitter charges, and the beam grabs the wrecked Bird of Prey"><br><b>Got you.</b> Her tractor emitter powers up and grabs what's left of the Bird of Prey.</td>
-    <td><img src="pictures/grissom-warp.webp" alt="The Grissom's warp grilles light up, and she jumps to warp"><br><b>And off she goes.</b> Her warp grilles light up, and she's gone.</td>
-  </tr>
-</table>
-
-Yes, the little science ship wins this one.
-
-I staged the fight, but everything you see was recorded in the running game, on its original engine. The phaser shots and the launch of the torpedo are slowed down, and the tractor emitter charges at double speed.
-
 ### The stress test
 
 I put 14 high-polygon ships in one battle, seven against seven, to see how much the old engine from 2000 can take.
@@ -359,196 +218,24 @@ Regula I was the first station with a new model, and now there are three. The tw
   </tr>
 </table>
 
-### Weapons and effects
+### Weapons, effects and space
+
+These have pages of their own, too.
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="pictures/warp.webp" alt="The Okinawa jumping to warp"><br><b>Warp.</b> The grilles light up, flash white at the jump, and the stars turn into rainbow streaks like in the movies.</td>
-    <td width="50%"><img src="pictures/cloak.webp" alt="A K't'inga cloaking and decloaking"><br><b>Cloak.</b> The K't'inga ripples apart into red, green and blue, fades into the nebula, and comes back.</td>
+    <td width="50%"><a name="weapons-and-effects"></a><a name="shield-hits-and-scorch-marks"></a><a href="showcase/weapons.md"><img src="pictures/still-weapons.jpg" width="100%" alt="A radiation cannon burns a scar into the Lexington"></a><br><b><a href="showcase/weapons.md">Weapons and effects</a></b><br>Phasers, disruptors, warp, cloaking, explosions, shield hits and scorch marks.</td>
+    <td width="50%"><a name="photon-torpedoes-that-curve"></a><a name="plasma-torpedoes"></a><a href="showcase/torpedoes.md"><img src="pictures/still-torpedoes.jpg" width="100%" alt="A violet plasma torpedo leaves a Romulan ship"></a><br><b><a href="showcase/torpedoes.md">Torpedoes</a></b><br>Photon torpedoes that curve, and Romulan plasma in three sizes.<br><a href="https://youtu.be/npRN9VEf9oM">▶ Watch it with sound on YouTube</a></td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/phasers.jpg" alt="Phaser hit, before and after"><br><b>Phasers.</b> A bright core, sparks and light on the hull.</td>
-    <td><img src="pictures/photon-torpedo.jpg" alt="Photon torpedo, before and after"><br><b>Photon torpedoes.</b> They used to be flat pictures. Now they're glowing balls of light.</td>
+    <td><a name="tractor-beams"></a><a href="showcase/tractor-beams.md"><img src="pictures/still-tractor-beams.jpg" width="100%" alt="The Lexington holds a K't'inga with her tractor beam"></a><br><b><a href="showcase/tractor-beams.md">Tractor beams</a></b><br>Six races, six beams, and the Lexington's Quantum Carrier Wave.<br><a href="https://youtu.be/Wx4-HqfY4WI">▶ Watch it with sound on YouTube</a></td>
+    <td><a name="space"></a><a name="light-from-planets-suns-and-nebulae"></a><a name="atmospheric-entry"></a><a href="showcase/space.md"><img src="pictures/still-space.jpg" width="100%" alt="The Okinawa burns into the atmosphere of Qo'noS"></a><br><b><a href="showcase/space.md">Space</a></b><br>Skies, suns, new light on your ship, and the way down into an atmosphere.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/battle-damage.jpg" alt="Battle damage, before and after"><br><b>Battle damage.</b> Shoot a hole in a ship and you see decks, beams and glowing metal inside.</td>
-    <td><img src="pictures/explosion.jpg" alt="Ship explosion, before and after"><br><b>Explosions.</b> A new fireball and shock ring, and the debris is made from pieces of the ship herself.</td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="pictures/explosion.webp" width="100%" alt="A photon torpedo shoots an engine off a K't'inga, then the whole ship explodes"><br><b>One torpedo, then the big one.</b> The K't'inga loses an engine and leaks plasma, and then the whole ship goes up. In a real fight she falls apart piece by piece first, so I skipped ahead a little here.</td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="pictures/disruptors.webp" width="100%" alt="Klingon disruptors hitting the Okinawa, the original first and then mine"><br><b>Disruptors.</b> The original first, then mine. The bolts glow now, and when they hit, they burst into sparks and light up the Okinawa's hull. The clip is slowed down, because in the game it's over in a blink.<br><a href="https://youtu.be/U_ODPXzkY7U"><b>▶ Watch it with sound on YouTube</b></a></td>
+    <td><a name="black-holes"></a><a href="showcase/black-holes.md"><img src="pictures/lexington-black-hole.jpg" width="100%" alt="The U.S.S. Lexington in front of the blue black hole"></a><br><b><a href="showcase/black-holes.md">Black holes</a></b><br>There are three of them, and you can fly right in.</td>
+    <td><a name="space-hazards"></a><a href="showcase/space-hazards.md"><img src="pictures/still-space-hazards.jpg" width="100%" alt="A K't'inga in front of a sun that is about to flare"></a><br><b><a href="showcase/space-hazards.md">Space hazards</a></b><br>Solar flares, a pulsar, and what happens when you get too close to a black hole.</td>
   </tr>
 </table>
-
-<details>
-<summary><b>More effects:</b> losing an engine, thrusters</summary>
-<br>
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/losing-an-engine.jpg" alt="The Okinawa losing an engine, before and after"><br><b>Losing an engine.</b> It breaks away in one piece, and blue plasma streams out of the torn pylon.</td>
-    <td width="50%"><img src="pictures/thrusters.jpg" alt="Thrusters in a hard turn, before and after"><br><b>Thrusters.</b> Small jets fire at the edge of the saucer in a hard turn.</td>
-  </tr>
-</table>
-</details>
-
-### Photon torpedoes that curve
-
-In the original, photon torpedoes flew in a straight line and never turned. In the shows they could home in. So now they do it here, too.
-
-**[▶ Watch it with sound on YouTube](https://youtu.be/npRN9VEf9oM)**
-
-<table>
-  <tr>
-    <td colspan="2"><img src="pictures/torpedo-curve.webp" width="100%" alt="A photon torpedo flies straight as in the original, two new ones bend round to targets at the side, and one goes straight at a target dead ahead"><br><b>Before and after.</b> They used to fly straight at the target. Now they leave straight along the tube. If the target is off to the side, they bend round to it. If it's dead ahead, they just go straight in. The blue and orange lines are drawn in to show the path.</td>
-  </tr>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/torpedo-close.webp" alt="A photon torpedo flies past the camera, then two hit the Lexington's shields"><br><b>Coming right at you.</b> One flies past the camera, and then you see them from the Lexington, the way the target does.</td>
-    <td width="50%"><img src="pictures/torpedo-trio.webp" alt="Photon torpedoes at game speed, then three ships firing together"><br><b>At game speed.</b> This is how fast it really goes. After that, three ships fire together.</td>
-  </tr>
-</table>
-
-They also turn after a moving target, but gently: two degrees at most. In test battles, 88 percent of them hit instead of 80. They fly twice as far now, too. Both sides get the same torpedoes, and you can switch the curve and the homing off separately in the options.
-
-All shots are slowed down, except the ones marked "At game speed".
-
-### Plasma torpedoes
-
-The Romulans fire these in three sizes: gold is light, violet is medium and green is heavy. The first three clips are in slow motion.
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/plasma.webp" alt="Light, medium and heavy plasma torpedoes leaving three Romulan ships"><br><b>Three sizes.</b> The Gladius fires a light one, a Centurion a medium one, and a Warbird a heavy one.</td>
-    <td width="50%"><img src="pictures/plasma-shields.webp" alt="Light, medium and heavy plasma torpedoes hitting a dreadnought's shields"><br><b>On the shields.</b> The plasma splashes over them, and a torn wave races on toward the engines. The bigger the torpedo, the farther it gets.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/plasma-hull.webp" alt="Light, medium and heavy plasma torpedoes hitting bare hull, and the burns they leave"><br><b>On bare hull.</b> The torpedo bursts, a blast wave rolls out, and lightning jumps across the plating. The burns stay for the whole mission.</td>
-    <td><img src="pictures/plasma-field.webp" alt="A heavy plasma torpedo coming apart as it flies"><br><b>Outrun one!</b> A plasma torpedo gets weaker the longer it flies, and now you can see it. The field around it tears open until nothing is left. The second half of this clip is in slow motion.</td>
-  </tr>
-</table>
-
-### Tractor beams
-
-In the original, all six races shared the same beam. Now every race pulls in its own way, with its own sound.
-
-It's all filmed in the game, but I staged the flying for the camera. The clips run a bit faster here. I'm still testing the beams.
-
-**[▶ Watch it with sound on YouTube](https://youtu.be/Wx4-HqfY4WI)**
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/tractor-beams.webp" alt="The tractor beams of all six races"><br><b>Six races, six beams.</b> Starfleet, Klingon, Romulan, Gorn, Tholian and Sha'kurian. The Gorn beam wraps around you like a snake!</td>
-    <td width="50%"><img src="pictures/tractor-grip.webp" alt="Tractor beams holding the U.S.S. Grissom, up close"><br><b>The grip.</b> Up close you can see how each beam grabs the hull. The poor Grissom had to try them all.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/tractor-lexington.webp" alt="The Lexington's tractor beam charges, fires and holds a K't'inga"><br><b>The Lexington's emitters.</b> The original beam started somewhere in the middle of the ship. Now it comes out of a small emitter on the hull, and you can watch it charge. The harder the K't'inga fights, the brighter the beam.</td>
-    <td><img src="pictures/tractor-okinawa.webp" alt="The Okinawa's tractor beam charges, fires and holds a B'rel"><br><b>The Okinawa's emitters.</b> She has one under the keel and one on the bow of the saucer, so she can grab ships above and below her. This B'rel isn't happy about it.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/tractor-then-now.webp" alt="The original tractor beam and the new one, one after the other"><br><b>Then and now.</b> The beam from 2000, then mine.</td>
-    <td><img src="pictures/emitter-senator.jpg" alt="The tractor emitter under the bow of the Senator"><br><b>The Senator's emitter.</b> Sixteen ships have theirs now. That's every rebuilt ship except the four Clydesdales.</td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="pictures/tractor-flow.webp" width="100%" alt="A K't'inga holds the Grissom with a tractor beam that flows without a break"><br><b>The Klingon beam keeps flowing.</b> It used to pull, pause and pull again. One of you on Reddit wanted it to flow all the time, and you were right! If you like the old pulls better, they're still in the options.<br><a href="https://youtu.be/kFI5KgbYNpc"><b>▶ Watch it with sound on YouTube</b></a></td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="pictures/qcb.webp" width="100%" alt="The Lexington fires her QCB at a K't'inga"><br><b>The Lexington's QCB.</b> That's her special weapon, the Quantum Carrier Wave. It rides on a tractor beam: it grabs the target, then sends five pulses of plasma down the beam and all over the shields. In the original it was a plain green tube.</td>
-  </tr>
-</table>
-
-### Shield hits and scorch marks
-
-Every kind of weapon hits the shields in its own way. Phasers sizzle, disruptor bolts crack them like glass, and torpedo fire spreads out flat. Once the shields are gone, every weapon leaves its mark on the hull, and those marks stay for the whole mission.
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/shield-hits.webp" alt="Disruptor bolts hitting the Okinawa's shields until they fail"><br><b>Shields failing.</b> When a side gives out, it burns away. The next shot lands on the hull.</td>
-    <td width="50%"><img src="pictures/scorch-marks.webp" alt="A radiation cannon burning a scar into the Lexington"><br><b>Scorch marks.</b> The Preax's radiation cannon hits the Lexington. Lightning crawls over the hull and burns in a scar that glows and cools down.</td>
-  </tr>
-  <tr valign="top">
-    <td><img src="pictures/shields.jpg" alt="Torpedo hitting the shields, before and after"><br><b>Shields.</b> They used to look like blue mist. Now they flare right where the hit lands.</td>
-    <td><img src="pictures/battle-scars.jpg" alt="Battle scars, before and after"><br><b>Battle scars.</b> The same shots were fired at both ships. The original hull shows nothing.</td>
-  </tr>
-</table>
-
-### Space
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/star-sky.jpg" alt="The star sky, before and after"><br><b>The star sky.</b> It used to be blurry. Now the gas has fine detail, and the stars are small and sharp.</td>
-    <td width="50%"><img src="pictures/star-skies.jpg" alt="Four more star skies, before and after"><br><b>More skies.</b> The look changes from system to system. Some are full of gas and stars, and some are almost black.</td>
-  </tr>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/qonos.jpg" alt="Qo'noS, before and after"><br><b>Qo'noS.</b> The Klingon homeworld looked a lot like Earth. Now it's green, with city lights on the night side.</td>
-    <td width="50%"><img src="pictures/suns.jpg" alt="A sun, before and after"><br><b>The suns.</b> In the original you could count the corners. Now they're round, and the surface moves.</td>
-  </tr>
-</table>
-
-<details>
-<summary><b>More suns:</b> all seven kinds in one picture</summary>
-<br>
-<p align="center"><img src="pictures/seven-suns.jpg" width="70%" alt="The seven kinds of suns, with small pictures of the originals"></p>
-</details>
-
-### Light from planets, suns and nebulae
-
-<p align="center"><img src="pictures/space-light.webp" width="100%" alt="Ships near a sun, a gas giant, Qo'noS and a nebula, with the original lighting and the new lighting"></p>
-
-In the original, the soft light around your ship was the same everywhere. Now it comes from what's around you: a gas giant warms up your hull, Qo'noS turns it green, and a nebula turns it blue. One of you on Reddit asked about the lighting, and that got me started. You can make it stronger or weaker in the options.
-
-My new ships are in both halves of this clip. Only the lighting changes.
-
-### Black holes
-
-<p align="center"><img src="pictures/lexington-black-hole.jpg" width="100%" alt="The U.S.S. Lexington in front of the blue black hole"></p>
-
-There are three in the game: a blue one, a red one and a golden one. The red one is already in the sky in the first campaign mission.
-
-<table>
-  <tr valign="top">
-    <td width="50%"><img src="pictures/black-holes.jpg" alt="The red, blue and golden black holes, before and after"><br><b>The black holes.</b> They used to be flat painted disks. Now light bends around them, the gas swirls, and jets shoot out of both ends.</td>
-    <td width="50%"><img src="pictures/black-hole-inside.webp" alt="The Okinawa flying into the blue black hole's gas, then inside the red one"><br><b>Fly right in.</b> The disk is made of layers of gas now, and you can fly between them. The way in is sped up here.<br><br><img src="pictures/black-hole-rocks.webp" alt="A huge rock, a torn piece of hull and a crystal passing the Okinawa"><br><b>Rocks and wrecks.</b> They circle the hole together with the gas. In the game they race past you, so here the camera keeps up with them.</td>
-  </tr>
-</table>
-
-### Space hazards
-
-The original was quite sparse when it came to dangers in space, so I'm adding some. For now you'll find these in Quick Battle and in missions of their own, and I'm still testing them. If it gets too rough, you can turn each one down in the options.
-
-<table>
-  <tr>
-    <td><img src="pictures/black-hole-danger.webp" alt="Lightning and the pull of a black hole hitting the Okinawa"><br><b>Too close to a black hole.</b> Your sensors can barely see through the gas, and lightning can knock out your systems once your shields are down. Then the hole starts to pull. Go too deep, and full impulse won't get you out anymore. Warp out!</td>
-  </tr>
-  <tr>
-    <td><img src="pictures/black-hole-damage.webp" width="100%" alt="The Okinawa coming apart near a black hole"><br><b>Coming apart.</b> If you stay, the shields give out, the hull plating tears off, and whole pieces of the ship break away and fall into the hole.</td>
-  </tr>
-  <tr>
-    <td><img src="pictures/pulsar.webp" alt="A pulsar's beam rolling over the Okinawa's shields"><br><b>The pulsar.</b> Its two beams sweep around like a lighthouse, one turn every five seconds, and you have to fly between them.</td>
-  </tr>
-  <tr>
-    <td><img src="pictures/sensors-out.webp" alt="The sensor scope full of static after a pulsar's beam hits the Okinawa"><br><b>No signal.</b> Get caught without shields, and each pass knocks out one of your systems for a few seconds. Here it's the sensors: the scope turns to static, and you lose your target.</td>
-  </tr>
-  <tr>
-    <td><img src="pictures/solar-flare.webp" alt="A solar flare reaching the ship"><br><b>Solar flares.</b> Your science officer spots one building, and then you've got a few seconds to get out of its way. If you don't, it slams into your shields, like it does to the K't'inga here. Enemy captains try to dodge it, too.<br><a href="https://youtu.be/h5BpdbUD0f0"><b>▶ Watch it with sound on YouTube</b></a></td>
-  </tr>
-  <tr>
-    <td><img src="pictures/inside-a-flare.webp" width="100%" alt="The Lexington and a K't'inga inside a solar flare"><br><b>Inside a flare.</b> You can even fly through one. The fire tears at your shields, and without shields the bare hull burns.<br><a href="https://youtu.be/Mojzg2AOvSY"><b>▶ Watch it with sound on YouTube</b></a></td>
-  </tr>
-  <tr>
-    <td><img src="pictures/flare-gas.webp" width="100%" alt="The camera turns around the Okinawa inside a solar flare, with thick gas in front of her and behind her"><br><b>And now it's real gas.</b> The inside of a flare used to be flat layers. Now there are thick clouds all around your ship, in front of her and behind her.</td>
-  </tr>
-</table>
-
-Nebulae, gas giants, asteroid belts and suns also break up your viewscreen, each in its own way.
-
-### Atmospheric entry
-
-![The Okinawa burning into the atmosphere of Qo'noS, first the original game beside the Refit, then a close-up of the straining shield](pictures/atmospheric-entry.webp)
-
-In the original you could fly into a planet's atmosphere, but you only got some fog and a flicker of your shields. Now the air burns. The fire builds with your speed and with how deep you go, the shields strain at full impulse, and without shields the bare hull burns instead. Qo'noS has weather now, too: clouds you fly through, storms with lightning, sunsets, and city lights on the night side.
-
-**[▶ Watch it with sound on YouTube](https://youtu.be/M1-gFvRlwnA)**
 
 ### The displays
 
@@ -633,7 +320,7 @@ It's still very much a work in progress, but everything on this list is already 
 - **A name for every ship:** no more battles with three ships of the same name. On my Starfleet ships you can read the name and number on the hull, too.
 - **Three rebuilt stations:** Regula I, a Klingon outpost and a Starfleet monitoring station, plus the sensor probes and mines around it.
 - **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
-- **[Photon torpedoes that curve](#photon-torpedoes-that-curve)**, turn after their target a little, and fly twice as far.
+- **[Photon torpedoes that curve](showcase/torpedoes.md#photon-torpedoes-that-curve)**, turn after their target a little, and fly twice as far.
 - **New tractor beams**, a different one for each race, and a new look for the Lexington's special weapon, the Quantum Carrier Wave (QCB).
 - **New shields, explosions, warp jumps and cloaking.**
 - **A livelier galaxy:** a new star sky, a green Qo'noS with real weather, new suns, new black holes, and space hazards that can catch you if you're too slow. Planets, suns and nebulae also shine on your ship now.
@@ -682,11 +369,12 @@ I'm getting ready to film three new fights. The Okinawa meets a Romulan Gladius,
 
 ### January 1, 2027
 
-- **[The Excelsior has her own showcase now.](#the-excelsior)** Two cloaked Birds-of-Prey are waiting for her.
+- **[The Excelsior has her own showcase now.](showcase/excelsior.md)** Two cloaked Birds-of-Prey are waiting for her.
+- **The showcases have [pages](#ship-showcases) of [their own](#weapons-effects-and-space) now,** so this page loads a lot faster.
 
 ### December 31, 2026
 
-- **[The Tholian Ruby has her own showcase now.](#the-tholian-ruby)** She meets the Lexington, and she brings her web.
+- **[The Tholian Ruby has her own showcase now.](showcase/tholian-ruby.md)** She meets the Lexington, and she brings her web.
 - **[A first look at the next videos.](#a-first-look-at-the-next-videos)** The Okinawa meets a Gladius, the Lexington meets the Emperor, and the Kestral meets a Tholian Ruby.
 - **Three more ships are rebuilt:** [the Emperor](#the-ships), a Klingon battlecruiser with four warp engines, and two ships from before the refit, the Shuri and the Ajax.
 - **Finer hulls for the Bird of Prey and the Preax.** The Bird of Prey still moves her wings, of course.
@@ -697,7 +385,7 @@ I'm getting ready to film three new fights. The Okinawa meets a Romulan Gladius,
 - **Orders for your escorts.** Tell one ship or all of them to attack, defend, withdraw or form up.
 - **A new panel for every officer**, and your target stays the one you picked.
 - **Bugs fixed in seventeen campaign missions.** There were 29 of them in the original game. [NateJ45](https://github.com/NateJ45) found most of them or put me on the right track, thank you! Five are [written up here](https://github.com/Refit-Shipyards/klingon-academy-refit/blob/main/MISSION-FIXES.md).
-- **[Real gas inside a solar flare.](#space-hazards)** It's all around your ship now, not just flat layers.
+- **[Real gas inside a solar flare.](showcase/space-hazards.md)** It's all around your ship now, not just flat layers.
 - **Big battles run faster again.** I flew one with sixteen ships for eleven minutes, and nothing crashed.
 
 I'm still testing most of this.
@@ -705,25 +393,25 @@ I'm still testing most of this.
 ### December 30, 2026
 
 - **[The second film is out!](#the-third-side)** The Third Side: six ships, one small science station, and voices this time.
-- **[The Akula is in the game.](#the-akula-then-and-now)** She got a full rebuild, with shuttle bays, new thrusters and a finer hull.
+- **[The Akula is in the game.](showcase/akula.md)** She got a full rebuild, with shuttle bays, new thrusters and a finer hull.
 - **Three more ships:** the Excelsior, the original Constitution, and the Ruby cruiser, my first Tholian ship. Pictures are coming.
-- **[Photon torpedoes curve now](#photon-torpedoes-that-curve)**, turn after their target a little, and fly twice as far.
+- **[Photon torpedoes curve now](showcase/torpedoes.md#photon-torpedoes-that-curve)**, turn after their target a little, and fly twice as far.
 - **[A stress test with 14 ships](#the-stress-test)** in one battle. Big battles run faster now.
 - **Klingons fight like Klingons.** They strike, turn away while they reload, and come back.
 - **New orders** for the helm, the engineer and the weapons officer, each with a panel of their own.
 - **Gamepad support**, and battles you can set up and save in the simulator.
-- **More clips:** [the Senator's engines](#the-senator-up-close), [the Preax](#the-preax-up-close) and [the disruptors](#weapons-and-effects).
+- **More clips:** [the Senator's engines](showcase/senator.md), [the Preax](showcase/preax.md) and [the disruptors](showcase/weapons.md).
 
 I'm still testing most of this.
 
 ### December 29, 2026
 
-- **[The Grissom's rematch.](#the-grissoms-rematch)** A Bird of Prey against the little science ship, in six clips.
-- **[Two new clips of the Senator:](#the-senator-up-close)** she decloaks behind a K't'inga and fires a plasma torpedo.
+- **[The Grissom's rematch.](showcase/grissom.md)** A Bird of Prey against the little science ship, in six clips.
+- **[Two new clips of the Senator:](showcase/senator.md)** she decloaks behind a K't'inga and fires a plasma torpedo.
 - **[Finer hulls](#finer-hulls) are in the game!** Yesterday it was a test with one ship. Now the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa and the Grissom all have one.
 - **The Okinawa has a shuttle bay**, and the Grissom and the Lexington have real shuttle doors.
 - **Every light has a lamp** on those six ships. Shoot the lamp off, and its light goes out.
-- **[Light from planets, suns and nebulae](#light-from-planets-suns-and-nebulae)** shines on your ship now, in their own colors.
+- **[Light from planets, suns and nebulae](showcase/space.md#light-from-planets-suns-and-nebulae)** shines on your ship now, in their own colors.
 - **The Klingon tractor beam keeps flowing.** That was an idea from Reddit. Thank you!
 - **The first campaign mission has all its new models:** the jamming cruiser, the sensor probes and the mines are in.
 - **Small fixes:** the first big explosion doesn't stutter anymore, dark debris no longer vanishes in front of the black sky, and torpedo marks show up whole on the big ships.
