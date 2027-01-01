@@ -636,6 +636,8 @@ I'm getting ready to film two new fights. The Okinawa meets a Romulan Gladius, a
 
 After that it's the original Constitution's turn. She gets to meet a Tholian Ruby.
 
+<p align="center"><img src="pictures/next-kestral.jpg" width="100%" alt="Twenty-five small shots of the U.S.S. Kestral, the looks you can change in the options, and her fight with a Tholian Ruby"></p>
+
 ## News
 
 ### December 31, 2026
