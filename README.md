@@ -78,7 +78,7 @@ In the before and after pictures, the original game is on top and mine is below.
 
 ### The ships
 
-I started with the Okinawa, my favorite ship in the game. Twenty ships have new models so far, if you count all four Clydesdales. Fifteen of them also have a [finer hull](#finer-hulls) now.
+I started with the Okinawa, my favorite ship in the game. Twenty-two ships have new models so far, if you count all four Clydesdales. Seventeen of them also have a [finer hull](#finer-hulls) now.
 
 The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Kestral](showcase/kestral.md) is the newest one with a showcase, and nine ships have [a page of their own](#ship-showcases) now.
 
@@ -97,14 +97,14 @@ Every ship has a version number. It goes up as I work on her, so the Okinawa has
 
 | | Ships and their versions |
 |:--|:--|
-| **Starfleet, movie era** | Okinawa **3.3**, Lexington **1.9**, Grissom **1.6**, Excelsior **1.5**, Akula **1.2** |
-| **Starfleet, before the refit** | Kestral **1.6**, Shuri **1.2**, Ajax **1.0** |
+| **Starfleet, movie era** | Okinawa **3.4**, Lexington **2.0**, Grissom **1.7**, Excelsior **1.6**, Akula **1.3**, Miyako **1.0** |
+| **Starfleet, before the refit** | Kestral **1.7**, Shuri **1.3**, Ajax **1.1**, Nakijin **1.1** |
 | **Starfleet freighters** | all four Clydesdales **1.0** |
 | **Klingon** | K't'inga **1.6**, Bird of Prey **1.2.1**, Emperor **1.1**, jamming cruiser **1.0** |
 | **Romulan** | Preax **1.3**, Gladius **1.2**, Senator **1.1** |
 | **Tholian** | Ruby **1.0** |
 
-Nine of them only just got their newest version, so I'm still testing those.
+All of the Starfleet ships except the freighters only just got their newest version, so I'm still testing those. I measured them from bow to stern first, because some of the details were too big. The emblems have the right shape and place now, and the navigation lights are a lot smaller.
 
 <table>
   <tr valign="top">
@@ -118,6 +118,10 @@ Nine of them only just got their newest version, so I'm still testing those.
   <tr valign="top">
     <td><img src="pictures/ajax.jpg" alt="U.S.S. Ajax, before and after"><br><b>U.S.S. Ajax.</b> The Akula from before the refit, with one engine above the saucer and one below. Only the lower one carries her number, just like in 2000.</td>
     <td><img src="pictures/shuri.jpg" alt="U.S.S. Shuri, from ahead and from behind"><br><b>U.S.S. Shuri.</b> The Okinawa from before the refit. She wasn't in the original game. She's all new.</td>
+  </tr>
+  <tr valign="top">
+    <td><img src="pictures/miyako.jpg" alt="U.S.S. Miyako, from ahead and from behind"><br><b>U.S.S. Miyako.</b> A high-warp version of the Okinawa, with a second deflector dish in the edge of her saucer. She's one and a half times as fast at warp. She wasn't in the original game.</td>
+    <td><img src="pictures/nakijin.jpg" alt="U.S.S. Nakijin, from ahead and from behind"><br><b>U.S.S. Nakijin.</b> The same idea for the Shuri, a generation earlier. Her dish is copper, like in the 1960s series.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/ktinga.jpg" alt="K't'inga battlecruiser, before and after"><br><b>K't'inga battlecruiser.</b> New hull plating, a layered command section and a torpedo tube that glows.</td>
@@ -235,7 +239,9 @@ The Excelsior had a bit of a bad day: she narrowly missed a solar flare, only to
 
 <p align="center"><img src="pictures/stress-test-2.webp" width="100%" alt="A solar flare just misses the Excelsior, her engines tear off, and she blows up beside a K't'inga"></p>
 
-It averaged about 54 frames a second on my old Core i7-2600K with an RTX 3060, and dipped to about 20 for a few seconds at a time. I think I've found the cause of those dips: the burn marks that weapons leave on a hull. When a part breaks off, the marks around it have to be cut to the new edge, and the game waits while that happens. I'm testing a fix.
+It averaged about 54 frames a second on my old Core i7-2600K with an RTX 3060, and dipped to about 20 for a few seconds at a time. I think I've found the cause of those dips: the burn marks that weapons leave on a hull. When a part breaks off, the marks around it have to be cut to the new edge, and the game had to wait while that happened.
+
+That's fixed now. In my next test, three battles with sixteen ships each stayed at 59 to 60 frames a second, and the game doesn't go higher than 60. I still want to play a long one myself.
 
 This is also the first video with the new bridge crews, starting with the Federation.
 
@@ -343,18 +349,18 @@ The Okinawa and the little science ship Grissom are on a quiet cruise when the K
 | ✅ **Shields, explosions, warp and cloaking** | All of them look new |
 | ✅ **Tractor beams** | Every race has its own |
 | ✅ **Displays** | New for all six races, with order menus you can read and buttons that light up |
-| ✅ **Controls and orders** | Mouse, WASD keys or gamepad, and orders for your crew and escorts |
+| ✅ **Controls and orders** | Mouse, WASD keys or gamepad, orders for your crew, and escorts that fly in formation |
 | ✅ **Your own battles** | Set them up in the simulator in two steps, and save them for later |
 | ✅ **Ship names** | Every ship in your own battles has her own name now |
 | 🔧 **Crew voices** | New bridge crews for Starfleet and the Romulans so far |
-| 🔧 **Ships** | Twenty are rebuilt, the rest still have their original look |
+| 🔧 **Ships** | Twenty-two are rebuilt, the rest still have their original look |
 | 🔧 **Stations** | Three are rebuilt |
 | 🔧 **Special weapons** | The Lexington's Quantum Carrier Wave, the Emperor's Shield Breaker, the Preax's radiation cannon and the Tholian web are new |
 | 🔧 **Menus** | All new, except for a few pages like multiplayer and the credits |
 | 🔧 **Stars and planets** | New stars, suns and black holes, and a green Qo'noS |
 | 🔧 **Space hazards** | Solar flares, a pulsar and black holes so far |
 | 🔧 **Enemy captains** | Romulan and Federation captains talk in a fight, and Klingons fight like Klingons |
-| 🔧 **Big battles** | [Sixteen ships in one battle](#the-stress-tests) averaged about 54 frames a second on my old PC, with some dips that I'm working on |
+| 🔧 **Big battles** | [Sixteen ships in one battle](#the-stress-tests) stayed at 59 to 60 frames a second in my newest test, on my old PC |
 | 🔧 **First campaign mission** | All of its ships and stations are new, and I'm testing it |
 | 🔧 **The other 24 campaign missions** | Sixteen of them have bug fixes, but none of them are remastered yet |
 | 🔧 **Cutscenes** | I'm cleaning up the intro video first |
@@ -367,8 +373,8 @@ A reader suggested this table. Thank you!
 
 It's still very much a work in progress, but everything on this list is already in the game on my PC.
 
-- **[Twenty rebuilt ships](#which-version-is-in-the-game):** the Okinawa, the Lexington, the Grissom, the Akula, the Excelsior, the original Constitution, the Shuri, the Ajax, the K't'inga, the Emperor, the Bird of Prey, a jamming cruiser, the Preax, the Gladius, the Senator, the Tholian Ruby cruiser and the four Clydesdales. The rest of the fleet still has its original look for now.
-- **[Finer hulls](#finer-hulls)** for fifteen of them, far past the old polygon limit.
+- **[Twenty-two rebuilt ships](#which-version-is-in-the-game):** the Okinawa, the Miyako, the Lexington, the Grissom, the Akula, the Excelsior, the original Constitution, the Shuri, the Nakijin, the Ajax, the K't'inga, the Emperor, the Bird of Prey, a jamming cruiser, the Preax, the Gladius, the Senator, the Tholian Ruby cruiser and the four Clydesdales. The rest of the fleet still has its original look for now.
+- **[Finer hulls](#finer-hulls)** for seventeen of them, far past the old polygon limit.
 - **A name for every ship:** no more battles with three ships of the same name. On my Starfleet ships you can read the name and number on the hull, too.
 - **Three rebuilt stations:** Regula I, a Klingon outpost and a Starfleet monitoring station, plus the sensor probes and mines around it.
 - **New weapon effects:** phasers, photon torpedoes, plasma torpedoes and disruptors, each with its own shield hits and scorch marks.
@@ -385,9 +391,9 @@ It's still very much a work in progress, but everything on this list is already 
 - **Klingons who fight like Klingons:** they strike, turn away while they reload, and come back.
 - **New bridge crews for Starfleet and the Romulans:** eight new voices each, from the captain to the communications officer. They answer your orders and tell you what's going on in the fight.
 - **New orders for your crew:** tell your helm which side to show, how close to fly and how bold to be. Every officer has a new panel now.
-- **Orders for your escorts:** send one ship or all of them to attack, defend, withdraw or form up.
+- **Orders for your escorts:** send one ship or all of them to attack, defend, withdraw or form up. They can fly behind you, beside you, ahead of you, all around you or in two wings.
 - **Bug fixes for seventeen campaign missions.** Some of them could get stuck and never end.
-- **Your own battles:** in the simulator you first set the distance, the positions and how the enemies arrive, then you pick the ships. You can save it all for later.
+- **Your own battles:** in the simulator you first set the distance, the positions and how the enemies arrive, then you pick the ships. You can give yourself some time to get ready, too, and save it all for later.
 - **Easier controls:** fly with the mouse, WASD keys or a gamepad, with a camera that follows your target.
 
 ## What's next
@@ -415,6 +421,13 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 ### January 1, 2027
 
+- **New versions of all my Starfleet ships except the freighters.** A viewer told me that some details looked too big, and they had a point. So I measured the ships and did the emblems, the navigation lights and some of the phaser mounts again. The Okinawa and the Akula have bigger windows now, and the Grissom has windows like the filming model.
+- **Two new ships, the [Miyako and the Nakijin](#the-ships).** They're high-warp versions of the Okinawa and the Shuri, and they get there one and a half times as fast.
+- **Regula I and the Klingon outpost got measured, too.** Their lights are smaller now, and Regula I has smaller windows and docking rings. She looks a lot bigger that way!
+- **Your escorts can fly in formation.** Behind you, beside you, ahead of you, all around you or in two wings. You can change it in the middle of a battle.
+- **Time to get ready.** You can have up to two minutes before the enemy comes for you, or as long as you like until you attack. Enemies also don't warp right on top of you at the start anymore.
+- **One key for each job of the mouse:** one for the cursor, one for steering and one for looking around. A line on the screen shows which one is on.
+- **[Big battles don't slow down for the burn marks anymore.](#the-stress-tests)**
 - **[Deck by deck.](showcase/deck-by-deck.md)** How many decks would fit inside the Lexington, the Akula and the Okinawa? I counted.
 - **A small correction:** my triangle counts for seven of the original models were too high. I had also counted the panels you only see when a part breaks off. They're right on this page now, but my videos still show the old numbers.
 - **[A second stress test, with 16 ships and a solar flare.](#the-stress-tests)** The Excelsior had a bit of a bad day.

@@ -37,7 +37,7 @@ Her design takes a very slight influence from *Strange New Worlds*. I've always 
   </tr>
 </table>
 
-I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedoes are slowed down. This is version 1.6 of her.
+I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedoes are slowed down. This is version 1.6 of her. Version 1.7 is in the game now, with a better emblem and smaller navigation lights.
 
 ### All of it at a glance
 

@@ -28,7 +28,7 @@ In the game she's known for one weapon, the Quantum Carrier Wave. This time a cl
   </tr>
 </table>
 
-I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedo launch are slowed down. This is version 1.9 of her.
+I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedo launch are slowed down. This is version 1.9 of her. Version 2.0 is in the game now, with a better emblem and smaller navigation lights.
 
 ### More pictures
 

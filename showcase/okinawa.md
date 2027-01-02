@@ -25,7 +25,7 @@ She was the first ship I rebuilt, and she's still my favorite. This time a Romul
   </tr>
 </table>
 
-I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedo launch are slowed down. This is version 3.3 of her.
+I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedo launch are slowed down. This is version 3.3 of her. Version 3.4 is in the game now, with a better emblem and smaller navigation lights.
 
 ### More pictures
 
