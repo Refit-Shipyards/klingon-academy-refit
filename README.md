@@ -202,7 +202,7 @@ So now the mod takes a ship's outer hull away from the old engine and draws a mu
 
 The old engine still does all the rest: flying, weapons, hits, damage and cloaking.
 
-This started as a test with one ship. Now it's in the game, and **fifteen ships have a finer hull.** Only the jamming cruiser and the four Clydesdales don't have one yet. The first six were the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa and the Grissom. They have more than 150,000 triangles each, with new hatches, vents and hull plates. In these pictures my earlier model is on top, and the finer hull is below.
+This started as a test with one ship. Now it's in the game, and **seventeen ships have a finer hull.** Only the jamming cruiser and the four Clydesdales don't have one yet. The first six were the Senator, the Gladius, the K't'inga, the Lexington, the Okinawa and the Grissom. They have more than 150,000 triangles each, with new hatches, vents and hull plates. In these pictures my earlier model is on top, and the finer hull is below.
 
 <table>
   <tr valign="top">
