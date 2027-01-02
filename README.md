@@ -80,7 +80,7 @@ In the before and after pictures, the original game is on top and mine is below.
 
 I started with the Okinawa, my favorite ship in the game. Twenty-two ships have new models so far, if you count all four Clydesdales. Seventeen of them also have a [finer hull](#finer-hulls) now.
 
-The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Kestral](showcase/kestral.md) is the newest one with a showcase, and nine ships have [a page of their own](#ship-showcases) now.
+The newest three are the Emperor, a Klingon battlecruiser, and two ships from before the refit: the Shuri, an older Okinawa, and the Ajax, an older Akula. [The Emperor](showcase/emperor.md) is the newest one with a showcase, and ten ships have [a page of their own](#ship-showcases) now.
 
 My Starfleet ships just got new letters, thrusters and phaser banks, and the pictures here show them. The [finer hull](#finer-hulls) pictures and some of the clips on [the ship pages](#ship-showcases) are a little older.
 
@@ -131,7 +131,7 @@ Most of these only just got their newest version, so I'm still testing them. I m
     <td colspan="2" align="center"><img src="pictures/klingon-emblems.jpg" width="70%" alt="The Klingon emblem under the K't'inga, the Emperor and the B'rel, my earlier version and the new one"><br><b>The Klingon emblem.</b> In the films it's a lot bigger than I had it, and the blades have a different shape. I kept it red.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/emperor.jpg" alt="Emperor battlecruiser, before and after"><br><b>Emperor battlecruiser.</b> Her shape was made just for this game, so I kept it. She had 615 triangles, and now she has 67,928. Her wings have real plates, and her guns finally have barrels.</td>
+    <td><img src="pictures/emperor.jpg" alt="Emperor battlecruiser, before and after"><br><b>Emperor battlecruiser.</b> Her shape was made just for this game, so I kept it. She had 615 triangles, and now she has 67,928. Her wings have real plates, and her guns finally have barrels. She has <a href="showcase/emperor.md">a page of her own</a>, too.</td>
     <td><img src="pictures/emperor-stern.jpg" alt="The Emperor from behind, before and after"><br><b>The Emperor from behind.</b> Her engines glow brighter the faster she goes, and so does the red light on her hull. Knock them out, and it all goes dark.</td>
   </tr>
   <tr valign="top">
@@ -157,8 +157,9 @@ Most of these only just got their newest version, so I'm still testing them. I m
 Every ship here has a page of her own, with clips and close-ups. Click on one to go there.
 
 <table>
-  <tr>
-    <td colspan="2"><a name="the-kestral"></a><a name="a-first-look-at-the-next-videos"></a><a name="the-next-video-the-kestral"></a><a href="showcase/kestral.md"><img src="pictures/still-kestral.jpg" width="100%" alt="A Tholian Ruby fires on the Kestral's shields"></a><br><b><a href="showcase/kestral.md">The Kestral</a></b><br>Pick her torpedoes, pick a Tholian web, and then the fight starts.<br><a href="https://youtu.be/vsHXNGGPvmE">▶ Watch it with sound on YouTube</a></td>
+  <tr valign="top">
+    <td width="50%"><a name="the-emperor"></a><a href="showcase/emperor.md"><img src="pictures/still-emperor.jpg" width="100%" alt="The Emperor fires her Shield Breaker"></a><br><b><a href="showcase/emperor.md">The Emperor</a></b><br>A Romulan Senator meets her Shield Breaker.<br><a href="https://youtu.be/QsLHz1txYIU">▶ Watch it with sound on YouTube</a></td>
+    <td width="50%"><a name="the-kestral"></a><a name="a-first-look-at-the-next-videos"></a><a name="the-next-video-the-kestral"></a><a href="showcase/kestral.md"><img src="pictures/still-kestral.jpg" width="100%" alt="A Tholian Ruby fires on the Kestral's shields"></a><br><b><a href="showcase/kestral.md">The Kestral</a></b><br>Pick her torpedoes, pick a Tholian web, and then the fight starts.<br><a href="https://youtu.be/vsHXNGGPvmE">▶ Watch it with sound on YouTube</a></td>
   </tr>
   <tr valign="top">
     <td width="50%"><a name="the-lexington-up-close"></a><a href="showcase/lexington.md"><img src="pictures/still-lexington.jpg" width="100%" alt="The Lexington hits a Klingon Emperor with her Quantum Carrier Wave"></a><br><b><a href="showcase/lexington.md">The Lexington</a></b><br>A cloaked Emperor meets her Quantum Carrier Wave.<br><a href="https://youtu.be/VwZ-5O8wwXg">▶ Watch it with sound on YouTube</a></td>
@@ -424,6 +425,7 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 ### January 2, 2027
 
+- **[The Emperor has her own showcase now.](showcase/emperor.md)** A Romulan Senator picks a fight and meets her Shield Breaker.
 - **The Excelsior has the right fins now.** There was a solid block at the end of each engine, and a fan from Germany noticed that it didn't belong there. The film ship has two thin fins in that spot, so now mine has them, too.
 - **The Lexington has a smoother hull.** A viewer said that her plates looked too much like tiles, and they had a point.
 - **The Klingon ships got measured, too.** The [emblem](#which-version-is-in-the-game) under the K't'inga, the Emperor and the Bird of Prey has the shape of the films now, and it's a lot bigger. The K't'inga also has new rows of windows in her head, and the Preax has eight proper bridge windows instead of 28 tiny ones.
