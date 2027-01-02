@@ -1,0 +1,82 @@
+name: Bug report
+description: Something broke, looks wrong, or doesn't work the way it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Fill in what you can. A short report is better than none.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Also say what you expected instead, if it isn't obvious.
+      placeholder: The mission never ended after I reached the last system. I expected the debriefing.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where in the game?
+      options:
+        - Campaign mission
+        - Quick Battle or simulator
+        - Menus or options
+        - Installing or starting the game
+        - Somewhere else
+    validations:
+      required: true
+  - type: input
+    id: mission
+    attributes:
+      label: Mission, ship or map
+      placeholder: Mission 4, Bernard system
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen?
+      description: The last few things you did are the most useful part.
+      placeholder: |
+        1. Start mission 4
+        2. Clear the Bernard system
+        3. Warp to Schroeder
+  - type: dropdown
+    id: how-often
+    attributes:
+      label: Does it happen every time?
+      options:
+        - Every time
+        - Sometimes
+        - It happened once
+        - I haven't tried again
+  - type: dropdown
+    id: original
+    attributes:
+      label: Does it also happen in the original game, without the Refit?
+      options:
+        - I haven't checked
+        - "Yes"
+        - "No"
+  - type: input
+    id: refit-version
+    attributes:
+      label: Refit version
+      description: The version or date of your download.
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: Original game version
+      description: The game's readme.txt lists it near the top. Mention any other mods or patches, too.
+      placeholder: 1.02
+  - type: input
+    id: system
+    attributes:
+      label: Windows version and graphics card
+      placeholder: Windows 11, GeForce RTX 3060
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshots, video or log files
+      description: Drag files into this box. If the installer made a report, add that too. If you changed any Refit options, list them here.
