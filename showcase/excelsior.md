@@ -8,7 +8,7 @@ In *Star Trek VI*, Sulu brought the Excelsior in just in time to help finish off
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="../pictures/excelsior-turn.webp" alt="The Excelsior turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,145 triangles. Mine has 161,559.</td>
+    <td width="50%"><img src="../pictures/excelsior-turn.webp" alt="The Excelsior turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 732 triangles. Mine has 161,559.</td>
     <td width="50%"><img src="../pictures/excelsior-pass.webp" alt="A slow pass over the Excelsior's saucer, then a climb past her shuttle bay to the impulse engines"><br><b>A closer look.</b> Over her saucer, then past the shuttle bay and up to her impulse engines.</td>
   </tr>
   <tr>

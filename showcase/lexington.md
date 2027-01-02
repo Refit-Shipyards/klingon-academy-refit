@@ -8,7 +8,7 @@ In the game she's known for one weapon, the Quantum Carrier Wave. This time a cl
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="../pictures/lexington-turn.webp" alt="The Lexington turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,415 triangles. Mine has 193,340.</td>
+    <td width="50%"><img src="../pictures/lexington-turn.webp" alt="The Lexington turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 734 triangles. Mine has 193,340.</td>
     <td width="50%"><img src="../pictures/lexington-pass.webp" alt="A slow pass over the Lexington's name and bridge, then a climb past her shuttle bay to the impulse engines"><br><b>A closer look.</b> Over her name and bridge, then past the shuttle bay and up to her impulse engines.</td>
   </tr>
   <tr valign="top">
@@ -52,6 +52,8 @@ These are a little older.
 
 They used to be small loose shapes floating over the hull. Now they're real lamps, on the ships with a finer hull, the Clydesdales, Regula I and the Klingon outpost.
 </details>
+
+**How many decks would fit inside her?** [See her deck chart.](deck-by-deck.md#the-lexington)
 
 ---
 

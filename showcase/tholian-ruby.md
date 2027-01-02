@@ -8,7 +8,7 @@ The Tholians got one episode in the original series. Klingon Academy gave them a
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="../pictures/ruby-turn.webp" alt="The Tholian Ruby turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 730 triangles. Mine has 43,920.</td>
+    <td width="50%"><img src="../pictures/ruby-turn.webp" alt="The Tholian Ruby turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 331 triangles. Mine has 43,920.</td>
     <td width="50%"><img src="../pictures/ruby-pass.webp" alt="A slow pass over the Ruby's bow, then around her stern"><br><b>A closer look.</b> Over her bow first, then around her stern with its three blades.</td>
   </tr>
   <tr>

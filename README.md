@@ -112,7 +112,7 @@ Nine of them only just got their newest version, so I'm still testing those.
     <td width="50%"><img src="pictures/lexington.jpg" alt="U.S.S. Lexington, before and after"><br><b>U.S.S. Lexington.</b> Her class has only ever appeared in this game, so I kept its shape and added the detail it never had. She has <a href="showcase/lexington.md">a page of her own</a>, too.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/excelsior.jpg" alt="U.S.S. Excelsior, before and after"><br><b>U.S.S. Excelsior.</b> She had 1,145 triangles, and now she has 161,567. She has <a href="showcase/excelsior.md">a page of her own</a>, too.</td>
+    <td><img src="pictures/excelsior.jpg" alt="U.S.S. Excelsior, before and after"><br><b>U.S.S. Excelsior.</b> She had 732 triangles, and now she has 161,567. She has <a href="showcase/excelsior.md">a page of her own</a>, too.</td>
     <td><img src="pictures/kestral.jpg" alt="U.S.S. Kestral, before and after"><br><b>U.S.S. Kestral.</b> The original Constitution class. The red domes on her engines glow, and there are turning blades inside. Her design takes a very slight influence from <i>Strange New Worlds</i>. I've always thought the ships of the 1960s series would look better with some congruency across the eras. She has <a href="showcase/kestral.md">a page of her own</a>, too.</td>
   </tr>
   <tr valign="top">
@@ -170,6 +170,14 @@ Every ship here has a page of her own, with clips and close-ups. Click on one to
     <td><a name="the-preax-up-close"></a><a href="showcase/preax.md"><img src="pictures/still-preax.jpg" width="100%" alt="The feathers on the wings of the Preax"></a><br><b><a href="showcase/preax.md">The Preax up close</a></b><br>She decloaks and shows off her feathers.</td>
   </tr>
 </table>
+
+### Deck by deck
+
+How many decks would fit inside the Lexington, the Akula and the Okinawa? These ships come from games, so there's no filming model to look at, and I don't know of any official deck plans. So I measured my models and counted. It's my own estimate, so don't take it as canon.
+
+<p align="center"><a href="showcase/deck-by-deck.md"><img src="pictures/deck-by-deck.jpg" width="62%" alt="The Lexington with 15 decks, the Akula with 11 and the Okinawa with 6, drawn from the side with every deck numbered, and all three at the same scale"></a></p>
+
+**[See every ship's own deck chart](showcase/deck-by-deck.md)**, with her bridge up close and a person beside it.
 
 ### Finer hulls
 
@@ -407,6 +415,8 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 
 ### January 1, 2027
 
+- **[Deck by deck.](showcase/deck-by-deck.md)** How many decks would fit inside the Lexington, the Akula and the Okinawa? I counted.
+- **A small correction:** my triangle counts for seven of the original models were too high. I had also counted the panels you only see when a part breaks off. They're right on this page now, but my videos still show the old numbers.
 - **[A second stress test, with 16 ships and a solar flare.](#the-stress-tests)** The Excelsior had a bit of a bad day.
 - **Steering doesn't hold up the fight anymore.** Enemy captains, crew calls and the music used to pause while you held a steering key down. That was my bug, and it's fixed.
 - **More keys to choose from.** The Keys page in the options draws a keyboard now and lights up the keys that are still free.

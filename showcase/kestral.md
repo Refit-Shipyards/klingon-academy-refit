@@ -10,7 +10,7 @@ Her design takes a very slight influence from *Strange New Worlds*. I've always 
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="../pictures/kestral-turn.webp" alt="The Kestral turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,234 triangles. Mine has 175,265.</td>
+    <td width="50%"><img src="../pictures/kestral-turn.webp" alt="The Kestral turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 606 triangles. Mine has 175,265.</td>
     <td width="50%"><img src="../pictures/kestral-pass.webp" alt="A slow pass over the Kestral's name and bridge, then a look at her from behind, between the warp engines"><br><b>A closer look.</b> Over her name and bridge, then from behind, with her shuttle bay and impulse engines.</td>
   </tr>
   <tr valign="top">

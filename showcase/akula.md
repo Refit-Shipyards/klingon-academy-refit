@@ -8,7 +8,7 @@ The Akula never gets much love, so she got a full rebuild. Then I sent her strai
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="../pictures/akula-turn.webp" alt="The Akula turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,211 triangles. Mine has 82,270.</td>
+    <td width="50%"><img src="../pictures/akula-turn.webp" alt="The Akula turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 600 triangles. Mine has 82,270.</td>
     <td width="50%"><img src="../pictures/akula-pass.webp" alt="A slow pass over the Akula's saucer, then past her impulse engine and shuttle bay"><br><b>A closer look.</b> Over her name, then around to the impulse engine. She has shuttle bays now, too.</td>
   </tr>
   <tr valign="top">
@@ -26,6 +26,8 @@ The Akula never gets much love, so she got a full rebuild. Then I sent her strai
 **The Akula from all sides.**
 
 I staged the fight, but everything was recorded in the actual game, still running on its original engine. The thrusters, the phasers and the torpedo launch are slowed down.
+
+**How many decks would fit inside her?** [See her deck chart.](deck-by-deck.md#the-akula)
 
 ---
 

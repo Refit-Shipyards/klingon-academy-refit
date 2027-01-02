@@ -8,7 +8,7 @@ In *Star Trek III*, one shot from a Bird of Prey was enough to finish the Grisso
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="../pictures/grissom-turn.webp" alt="The Grissom turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 1,399 triangles. Mine has 175,149.</td>
+    <td width="50%"><img src="../pictures/grissom-turn.webp" alt="The Grissom turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 681 triangles. Mine has 175,149.</td>
     <td width="50%"><img src="../pictures/grissom-pass.webp" alt="A slow pass over the Grissom's saucer and engineering deck"><br><b>A closer look.</b> Over her name, the dome and the engineering deck.</td>
   </tr>
   <tr valign="top">

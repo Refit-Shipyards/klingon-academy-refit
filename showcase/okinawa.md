@@ -8,7 +8,7 @@ She was the first ship I rebuilt, and she's still my favorite. This time a Romul
 
 <table>
   <tr valign="top">
-    <td width="50%"><img src="../pictures/okinawa-turn.webp" alt="The Okinawa turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 938 triangles. Mine has 134,884.</td>
+    <td width="50%"><img src="../pictures/okinawa-turn.webp" alt="The Okinawa turns: the original model from 2000, then mine"><br><b>Then and now.</b> The original model from 2000 has 630 triangles. Mine has 134,884.</td>
     <td width="50%"><img src="../pictures/okinawa-pass.webp" alt="A slow pass over the Okinawa's name and bridge, then a climb from behind to her impulse engines"><br><b>A closer look.</b> Over her name and bridge, then up from behind to her impulse engines.</td>
   </tr>
   <tr valign="top">
@@ -41,6 +41,8 @@ These are a little older.
     <td><img src="../pictures/okinawa-name.jpg" alt="The name and number of the U.S.S. Okinawa"><br>Her name and number, lit by her own lamps.</td>
   </tr>
 </table>
+
+**How many decks would fit inside her?** [See her deck chart.](deck-by-deck.md#the-okinawa)
 
 ---
 
