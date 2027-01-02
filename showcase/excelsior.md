@@ -27,7 +27,7 @@ In *Star Trek VI*, Sulu brought the Excelsior in just in time to help finish off
   </tr>
 </table>
 
-I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedo launch are slowed down. This is version 1.4 of her. Version 1.6 is in the game now, with a better emblem and smaller navigation lights.
+I staged the fight, but everything was recorded in the running game, on its original engine. The thrusters, the phasers and the torpedo launch are slowed down. This is version 1.4 of her. Version 1.7 is in the game now, with a better emblem, smaller navigation lights and the fins of the film ship on her engines.
 
 ---
 

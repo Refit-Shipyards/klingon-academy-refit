@@ -97,14 +97,14 @@ Every ship has a version number. It goes up as I work on her, so the Okinawa has
 
 | | Ships and their versions |
 |:--|:--|
-| **Starfleet, movie era** | Okinawa **3.4**, Lexington **2.0**, Grissom **1.7**, Excelsior **1.6**, Akula **1.3**, Miyako **1.0** |
+| **Starfleet, movie era** | Okinawa **3.4**, Lexington **2.1**, Grissom **1.7**, Excelsior **1.7**, Akula **1.3**, Miyako **1.0** |
 | **Starfleet, before the refit** | Kestral **1.7**, Shuri **1.3**, Ajax **1.1**, Nakijin **1.1** |
 | **Starfleet freighters** | all four Clydesdales **1.0** |
-| **Klingon** | K't'inga **1.6**, Bird of Prey **1.2.1**, Emperor **1.1**, jamming cruiser **1.0** |
-| **Romulan** | Preax **1.3**, Gladius **1.2**, Senator **1.1** |
+| **Klingon** | K't'inga **1.7**, Bird of Prey **1.3**, Emperor **1.3**, jamming cruiser **1.0** |
+| **Romulan** | Preax **1.4**, Gladius **1.2**, Senator **1.1** |
 | **Tholian** | Ruby **1.0** |
 
-All of the Starfleet ships except the freighters only just got their newest version, so I'm still testing those. I measured them from bow to stern first, because some of the details were too big. The emblems have the right shape and place now, and the navigation lights are a lot smaller.
+Most of these only just got their newest version, so I'm still testing them. I measured the ships from bow to stern first, because some of the details had the wrong size. The emblems have the right shape and place now, and the navigation lights on the Starfleet ships are a lot smaller.
 
 <table>
   <tr valign="top">
@@ -112,7 +112,7 @@ All of the Starfleet ships except the freighters only just got their newest vers
     <td width="50%"><img src="pictures/lexington.jpg" alt="U.S.S. Lexington, before and after"><br><b>U.S.S. Lexington.</b> Her class has only ever appeared in this game, so I kept its shape and added the detail it never had. She has <a href="showcase/lexington.md">a page of her own</a>, too.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/excelsior.jpg" alt="U.S.S. Excelsior, before and after"><br><b>U.S.S. Excelsior.</b> She had 732 triangles, and now she has 161,567. She has <a href="showcase/excelsior.md">a page of her own</a>, too.</td>
+    <td><img src="pictures/excelsior.jpg" alt="U.S.S. Excelsior, before and after"><br><b>U.S.S. Excelsior.</b> She had 732 triangles, and now she has 163,667. She has <a href="showcase/excelsior.md">a page of her own</a>, too.</td>
     <td><img src="pictures/kestral.jpg" alt="U.S.S. Kestral, before and after"><br><b>U.S.S. Kestral.</b> The original Constitution class. The red domes on her engines glow, and there are turning blades inside. Her design takes a very slight influence from <i>Strange New Worlds</i>. I've always thought the ships of the 1960s series would look better with some congruency across the eras. She has <a href="showcase/kestral.md">a page of her own</a>, too.</td>
   </tr>
   <tr valign="top">
@@ -120,12 +120,15 @@ All of the Starfleet ships except the freighters only just got their newest vers
     <td><img src="pictures/shuri.jpg" alt="U.S.S. Shuri, from ahead and from behind"><br><b>U.S.S. Shuri.</b> The Okinawa from before the refit. She wasn't in the original game. She's all new.</td>
   </tr>
   <tr valign="top">
-    <td><img src="pictures/miyako.jpg" alt="U.S.S. Miyako, from ahead and from behind"><br><b>U.S.S. Miyako.</b> A high-warp version of the Okinawa, with a second deflector dish in the edge of her saucer. She's one and a half times as fast at warp. She wasn't in the original game.</td>
+    <td><img src="pictures/miyako.jpg" alt="U.S.S. Miyako, from ahead and from behind"><br><b>U.S.S. Miyako.</b> A high-warp version of the Okinawa. The Okinawa never had a deflector dish that you can see, so the Miyako gets a proper one, set into her bow like on the NX class. She's one and a half times as fast at warp. She wasn't in the original game.</td>
     <td><img src="pictures/nakijin.jpg" alt="U.S.S. Nakijin, from ahead and from behind"><br><b>U.S.S. Nakijin.</b> The same idea for the Shuri, a generation earlier. Her dish is copper, like in the 1960s series.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/ktinga.jpg" alt="K't'inga battlecruiser, before and after"><br><b>K't'inga battlecruiser.</b> New hull plating, a layered command section and a torpedo tube that glows.</td>
     <td><img src="pictures/bird-of-prey.jpg" alt="B'rel Bird of Prey, before and after"><br><b>B'rel Bird of Prey.</b> The feathers on her wings were a blurry picture. Now they're layered plates.</td>
+  </tr>
+  <tr valign="top">
+    <td colspan="2" align="center"><img src="pictures/klingon-emblems.jpg" width="70%" alt="The Klingon emblem under the K't'inga, the Emperor and the B'rel, my earlier version and the new one"><br><b>The Klingon emblem.</b> In the films it's a lot bigger than I had it, and the blades have a different shape. I kept it red.</td>
   </tr>
   <tr valign="top">
     <td><img src="pictures/emperor.jpg" alt="Emperor battlecruiser, before and after"><br><b>Emperor battlecruiser.</b> Her shape was made just for this game, so I kept it. She had 615 triangles, and now she has 67,928. Her wings have real plates, and her guns finally have barrels.</td>
@@ -418,6 +421,21 @@ This is my to-do list, not a promise. The order can change, and I don't have dat
 - More ships!
 
 ## News
+
+### January 2, 2027
+
+- **The Excelsior has the right fins now.** There was a solid block at the end of each engine, and a fan from Germany noticed that it didn't belong there. The film ship has two thin fins in that spot, so now mine has them, too.
+- **The Lexington has a smoother hull.** A viewer said that her plates looked too much like tiles, and they had a point.
+- **The Klingon ships got measured, too.** The [emblem](#which-version-is-in-the-game) under the K't'inga, the Emperor and the Bird of Prey has the shape of the films now, and it's a lot bigger. The K't'inga also has new rows of windows in her head, and the Preax has eight proper bridge windows instead of 28 tiny ones.
+- **A better target list.** Every ship gets one line with her name, her hull and her range, and you can sort them by danger, range or name. You can keep the list on your display, too.
+- **Your sight shows which weapons are ready.** Small marks around it light up when a weapon is loaded, pointing the right way and close enough.
+- **A jammed target doesn't flicker anymore.** You keep the last clear reading on your display until your sensors see her again.
+- **Your own shots hit better.** They aim for the middle of the ship now, and jamming gets weaker when you fly in close. You can switch both off in the options.
+- **Battles start when everything is loaded.** You wait a few seconds longer, but then it runs smoothly from the start.
+- **Phaser beams start on the phaser bank,** even when your ship is really fast.
+- **Smoother flying around the monitoring station** in the first campaign mission. Your graphics card does more of the work there now.
+
+I'm still testing most of this.
 
 ### January 1, 2027
 
